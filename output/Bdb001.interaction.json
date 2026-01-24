@@ -1,0 +1,4442 @@
+[
+  {
+    "start": 0.0,
+    "end": 6.0,
+    "speaker": "SPEAKER_03",
+    "text": "Yeah, we had a long discussion about how easy we want to make it for people to bleep things out."
+  },
+  {
+    "start": 6.0,
+    "end": 10.0,
+    "speaker": "UNKNOWN",
+    "text": "So, Morgan wants to make it hard."
+  },
+  {
+    "start": 10.0,
+    "end": 14.0,
+    "speaker": "UNKNOWN",
+    "text": "The counter is not moving again."
+  },
+  {
+    "start": 14.0,
+    "end": 16.0,
+    "speaker": "UNKNOWN",
+    "text": "It doesn't."
+  },
+  {
+    "start": 16.0,
+    "end": 18.0,
+    "speaker": "SPEAKER_03",
+    "text": "I didn't even check yesterday when it was moving."
+  },
+  {
+    "start": 18.0,
+    "end": 20.0,
+    "speaker": "SPEAKER_03",
+    "text": "It didn't move yesterday either when I started it."
+  },
+  {
+    "start": 20.0,
+    "end": 22.0,
+    "speaker": "SPEAKER_02",
+    "text": "I don't know if it doesn't like both."
+  },
+  {
+    "start": 22.0,
+    "end": 24.0,
+    "speaker": "SPEAKER_03",
+    "text": "Channel 3."
+  },
+  {
+    "start": 24.0,
+    "end": 29.0,
+    "speaker": "SPEAKER_02",
+    "text": "You know, I discovered something yesterday on these wireless ones."
+  },
+  {
+    "start": 29.0,
+    "end": 33.0,
+    "speaker": "SPEAKER_02",
+    "text": "You can tell if it's picking up breath noise and stuff."
+  },
+  {
+    "start": 33.0,
+    "end": 37.0,
+    "speaker": "SPEAKER_03",
+    "text": "Yeah, it has a little indicator on it, on the AAF."
+  },
+  {
+    "start": 37.0,
+    "end": 43.0,
+    "speaker": "SPEAKER_02",
+    "text": "So if you breathe under, breathe and then you see AAF go off, then you know."
+  },
+  {
+    "start": 43.0,
+    "end": 45.0,
+    "speaker": "SPEAKER_02",
+    "text": "It's picking up your mouth nice."
+  },
+  {
+    "start": 45.0,
+    "end": 47.0,
+    "speaker": "SPEAKER_05",
+    "text": "Oh, that's good. Because we have a lot of..."
+  },
+  {
+    "start": 47.0,
+    "end": 49.0,
+    "speaker": "UNKNOWN",
+    "text": "Yep, test."
+  },
+  {
+    "start": 49.0,
+    "end": 53.0,
+    "speaker": "SPEAKER_05",
+    "text": "In fact, if you listen to just the channels of people not talking, it's like..."
+  },
+  {
+    "start": 53.0,
+    "end": 59.0,
+    "speaker": "SPEAKER_05",
+    "text": "What? Did you see Hannibal recently or something?"
+  },
+  {
+    "start": 59.0,
+    "end": 61.0,
+    "speaker": "SPEAKER_05",
+    "text": "Exactly. Very disgusting."
+  },
+  {
+    "start": 61.0,
+    "end": 69.0,
+    "speaker": "SPEAKER_05",
+    "text": "Okay, so I was going to try to get out of here in half an hour because I really appreciate people coming."
+  },
+  {
+    "start": 69.0,
+    "end": 89.0,
+    "speaker": "SPEAKER_05",
+    "text": "And the main thing that I was going to ask people to help with today is to give input on what kinds of database format we should use in starting to link up things like word transcripts and annotations of word transcripts."
+  },
+  {
+    "start": 89.0,
+    "end": 101.0,
+    "speaker": "SPEAKER_05",
+    "text": "So anything that transcribers or discourse coders would ever put in the signal with time marks for words and phone boundaries and all the stuff we get out of the forced alignments in the recognizer."
+  },
+  {
+    "start": 101.0,
+    "end": 112.0,
+    "speaker": "SPEAKER_05",
+    "text": "So we have this... I think a starting point is clearly the channelized output of Dave Gelbart's program, which Don brought a copy of."
+  },
+  {
+    "start": 112.0,
+    "end": 114.0,
+    "speaker": "SPEAKER_03",
+    "text": "Yeah, I'm familiar with that."
+  },
+  {
+    "start": 114.0,
+    "end": 119.0,
+    "speaker": "SPEAKER_03",
+    "text": "So you sort of already have developed an XML format for this sort of stuff."
+  },
+  {
+    "start": 119.0,
+    "end": 124.0,
+    "speaker": "SPEAKER_03",
+    "text": "And so the only question is it the sort of thing that you want to use or not?"
+  },
+  {
+    "start": 124.0,
+    "end": 126.0,
+    "speaker": "SPEAKER_03",
+    "text": "Have you looked at that? I mean, I had a web page up."
+  },
+  {
+    "start": 126.0,
+    "end": 132.0,
+    "speaker": "SPEAKER_05",
+    "text": "Right. So I actually mostly need to be able to link up or..."
+  },
+  {
+    "start": 132.0,
+    "end": 134.0,
+    "speaker": "SPEAKER_05",
+    "text": "It's a question both of what the representation is."
+  },
+  {
+    "start": 134.0,
+    "end": 136.0,
+    "speaker": "SPEAKER_05",
+    "text": "I guess I am going to be standing up and drawing on it."
+  },
+  {
+    "start": 136.0,
+    "end": 138.0,
+    "speaker": "SPEAKER_03",
+    "text": "Okay, yeah. So you should definitely."
+  },
+  {
+    "start": 138.0,
+    "end": 146.0,
+    "speaker": "SPEAKER_03",
+    "text": "I've recently had that as a concept so that it has a single timeline and then you can have lots of different sections, each of which have IDs attached to it."
+  },
+  {
+    "start": 146.0,
+    "end": 150.0,
+    "speaker": "SPEAKER_03",
+    "text": "And then you can refer from other sections to those IDs if you want to."
+  },
+  {
+    "start": 150.0,
+    "end": 158.0,
+    "speaker": "SPEAKER_03",
+    "text": "So that you start with a timeline tag."
+  },
+  {
+    "start": 158.0,
+    "end": 162.0,
+    "speaker": "SPEAKER_03",
+    "text": "Timeline. And then you have a bunch of times."
+  },
+  {
+    "start": 162.0,
+    "end": 164.0,
+    "speaker": "SPEAKER_03",
+    "text": "I don't remember exactly what my notation was."
+  },
+  {
+    "start": 164.0,
+    "end": 166.0,
+    "speaker": "SPEAKER_03",
+    "text": "Oh, I remember seeing the same thing with this."
+  },
+  {
+    "start": 166.0,
+    "end": 171.0,
+    "speaker": "SPEAKER_03",
+    "text": "Yeah, t equals 1.32."
+  },
+  {
+    "start": 171.0,
+    "end": 174.0,
+    "speaker": "SPEAKER_03",
+    "text": "And then I also had optional things like accuracy."
+  },
+  {
+    "start": 174.0,
+    "end": 180.0,
+    "speaker": "SPEAKER_03",
+    "text": "And then id equals t10."
+  },
+  {
+    "start": 180.0,
+    "end": 190.0,
+    "speaker": "SPEAKER_03",
+    "text": "And then I also wanted to be able to not specify specifically what the time was and just have a stamp."
+  },
+  {
+    "start": 190.0,
+    "end": 193.0,
+    "speaker": "SPEAKER_03",
+    "text": "Yeah, so these are arbitrary assigned by a program, not by a user."
+  },
+  {
+    "start": 193.0,
+    "end": 195.0,
+    "speaker": "SPEAKER_03",
+    "text": "So you have a whole bunch of those."
+  },
+  {
+    "start": 195.0,
+    "end": 206.0,
+    "speaker": "SPEAKER_03",
+    "text": "And then somewhere further down, you might have something like an utterance tag, which has start equals t17 and equals t18."
+  },
+  {
+    "start": 206.0,
+    "end": 209.0,
+    "speaker": "SPEAKER_03",
+    "text": "So what that's saying is we know it starts at this particular time."
+  },
+  {
+    "start": 209.0,
+    "end": 211.0,
+    "speaker": "SPEAKER_03",
+    "text": "We don't know when it ends."
+  },
+  {
+    "start": 211.0,
+    "end": 212.0,
+    "speaker": "SPEAKER_03",
+    "text": "Okay."
+  },
+  {
+    "start": 212.0,
+    "end": 215.0,
+    "speaker": "SPEAKER_03",
+    "text": "Right? But it ends at this t18, which may be somewhere else."
+  },
+  {
+    "start": 215.0,
+    "end": 218.0,
+    "speaker": "SPEAKER_03",
+    "text": "We say there's another utterance."
+  },
+  {
+    "start": 218.0,
+    "end": 226.0,
+    "speaker": "SPEAKER_03",
+    "text": "We don't know what the time actually is, but we know that it's the same time as this end time."
+  },
+  {
+    "start": 226.0,
+    "end": 228.0,
+    "speaker": "SPEAKER_03",
+    "text": "Yeah, 38, whatever you want."
+  },
+  {
+    "start": 228.0,
+    "end": 231.0,
+    "speaker": "SPEAKER_01",
+    "text": "So you're essentially defining a lattice."
+  },
+  {
+    "start": 231.0,
+    "end": 233.0,
+    "speaker": "SPEAKER_03",
+    "text": "Yes, exactly."
+  },
+  {
+    "start": 233.0,
+    "end": 240.0,
+    "speaker": "SPEAKER_03",
+    "text": "And then these also have IDs."
+  },
+  {
+    "start": 240.0,
+    "end": 241.0,
+    "speaker": "SPEAKER_03",
+    "text": "Right?"
+  },
+  {
+    "start": 241.0,
+    "end": 261.0,
+    "speaker": "UNKNOWN",
+    "text": "So you could have some sort of other tag later in the file that would be something like, oh, I don't know, noise type equals door slam."
+  },
+  {
+    "start": 261.0,
+    "end": 268.0,
+    "speaker": "SPEAKER_03",
+    "text": "And then you could either say time equals a particular time mark or you could do other sorts of references."
+  },
+  {
+    "start": 268.0,
+    "end": 270.0,
+    "speaker": "SPEAKER_03",
+    "text": "Or you might have a prosody."
+  },
+  {
+    "start": 270.0,
+    "end": 272.0,
+    "speaker": "SPEAKER_03",
+    "text": "Prosody, right?"
+  },
+  {
+    "start": 272.0,
+    "end": 274.0,
+    "speaker": "SPEAKER_03",
+    "text": "D, T."
+  },
+  {
+    "start": 274.0,
+    "end": 277.0,
+    "speaker": "SPEAKER_05",
+    "text": "It's an O instead of an I, but the D is good."
+  },
+  {
+    "start": 277.0,
+    "end": 278.0,
+    "speaker": "SPEAKER_03",
+    "text": "You like the D?"
+  },
+  {
+    "start": 278.0,
+    "end": 279.0,
+    "speaker": "SPEAKER_03",
+    "text": "Yeah."
+  },
+  {
+    "start": 279.0,
+    "end": 280.0,
+    "speaker": "SPEAKER_03",
+    "text": "It's a good D."
+  },
+  {
+    "start": 280.0,
+    "end": 282.0,
+    "speaker": "SPEAKER_03",
+    "text": "So you could have some sort of type here."
+  },
+  {
+    "start": 282.0,
+    "end": 289.0,
+    "speaker": "SPEAKER_03",
+    "text": "And then you could have the utterance that it's referring to could be U17 or something like that."
+  },
+  {
+    "start": 289.0,
+    "end": 299.0,
+    "speaker": "SPEAKER_05",
+    "text": "Okay, so, I mean, that seems great for all of the encoding of things with time."
+  },
+  {
+    "start": 299.0,
+    "end": 301.0,
+    "speaker": "SPEAKER_05",
+    "text": "Oh, well."
+  },
+  {
+    "start": 301.0,
+    "end": 308.0,
+    "speaker": "SPEAKER_05",
+    "text": "I guess my question is more, what do you do with, say, a forced alignment?"
+  },
+  {
+    "start": 308.0,
+    "end": 310.0,
+    "speaker": "SPEAKER_05",
+    "text": "You've got all these phone labels."
+  },
+  {
+    "start": 310.0,
+    "end": 322.0,
+    "speaker": "SPEAKER_05",
+    "text": "What do you do if you just conceptually, if you get transcriptions where the words are staying but the time boundaries are changing because you've got a new recognition output?"
+  },
+  {
+    "start": 322.0,
+    "end": 337.0,
+    "speaker": "SPEAKER_05",
+    "text": "Sort of, what's the sequence of going from the waveforms that stay the same, the transcripts that may or may not change, and then the utterance, which are the time boundaries that may or may not change?"
+  },
+  {
+    "start": 337.0,
+    "end": 348.0,
+    "speaker": "SPEAKER_01",
+    "text": "That's actually very nicely handled here because you could, all you'd have to change is the time stamps in the timeline without changing the ID."
+  },
+  {
+    "start": 348.0,
+    "end": 356.0,
+    "speaker": "UNKNOWN",
+    "text": "Right, that's why you do that extra level of indirection so that you can just change the timeline."
+  },
+  {
+    "start": 356.0,
+    "end": 358.0,
+    "speaker": "SPEAKER_01",
+    "text": "Except the timeline is going to be huge."
+  },
+  {
+    "start": 358.0,
+    "end": 359.0,
+    "speaker": "SPEAKER_01",
+    "text": "Yes."
+  },
+  {
+    "start": 359.0,
+    "end": 361.0,
+    "speaker": "SPEAKER_01",
+    "text": "Yes, especially at the phone level."
+  },
+  {
+    "start": 361.0,
+    "end": 364.0,
+    "speaker": "SPEAKER_03",
+    "text": "I don't think I would do this for phone level."
+  },
+  {
+    "start": 364.0,
+    "end": 368.0,
+    "speaker": "SPEAKER_03",
+    "text": "I think for phone level you want to use some sort of binary representation because it'll be too dense otherwise."
+  },
+  {
+    "start": 368.0,
+    "end": 375.0,
+    "speaker": "SPEAKER_05",
+    "text": "Okay, so if you were doing that and you had this sort of companion thing that gets called up for phone level, what would that look like?"
+  },
+  {
+    "start": 375.0,
+    "end": 380.0,
+    "speaker": "UNKNOWN",
+    "text": "I would use just an existing way of doing it."
+  },
+  {
+    "start": 380.0,
+    "end": 388.0,
+    "speaker": "SPEAKER_01",
+    "text": "It's just a matter of being bigger, but if you have, you know, barring memory limitations, I mean, this is still..."
+  },
+  {
+    "start": 388.0,
+    "end": 394.0,
+    "speaker": "SPEAKER_03",
+    "text": "...parse limitations. I don't want to have this text file that you have to read in the whole thing to do something very simple for."
+  },
+  {
+    "start": 394.0,
+    "end": 401.0,
+    "speaker": "SPEAKER_01",
+    "text": "Oh no, you would use it only for purposes where you actually want the phone level information."
+  },
+  {
+    "start": 401.0,
+    "end": 407.0,
+    "speaker": "SPEAKER_05",
+    "text": "So you could have some file that configures how much information you want in your XML or something."
+  },
+  {
+    "start": 407.0,
+    "end": 413.0,
+    "speaker": "SPEAKER_03",
+    "text": "Right. I mean, I imagine you'd have multiple versions of this depending on the information that you want."
+  },
+  {
+    "start": 413.0,
+    "end": 418.0,
+    "speaker": "SPEAKER_03",
+    "text": "I'm just... What I'm wondering is whether... I think for word level this would be okay."
+  },
+  {
+    "start": 418.0,
+    "end": 424.0,
+    "speaker": "SPEAKER_03",
+    "text": "For word level it's alright. For lower than word level you're talking about so much data that I just... I don't know."
+  },
+  {
+    "start": 424.0,
+    "end": 425.0,
+    "speaker": "SPEAKER_03",
+    "text": "I don't know if that..."
+  },
+  {
+    "start": 425.0,
+    "end": 427.0,
+    "speaker": "SPEAKER_05",
+    "text": "I mean, we actually have... So one thing that Don is doing..."
+  },
+  {
+    "start": 427.0,
+    "end": 428.0,
+    "speaker": "SPEAKER_05",
+    "text": "Lattice is a big thing."
+  },
+  {
+    "start": 428.0,
+    "end": 434.0,
+    "speaker": "SPEAKER_05",
+    "text": "...we're running... For every frame you get a pitch value, and not only one pitch value, but different kinds of pitch values."
+  },
+  {
+    "start": 434.0,
+    "end": 440.0,
+    "speaker": "SPEAKER_03",
+    "text": "Yeah, I mean, for something like that I would use p-file or any frame level stuff I would use p-file."
+  },
+  {
+    "start": 440.0,
+    "end": 441.0,
+    "speaker": "SPEAKER_05",
+    "text": "Meaning?"
+  },
+  {
+    "start": 441.0,
+    "end": 447.0,
+    "speaker": "SPEAKER_03",
+    "text": "That's a... Well, or something like it. It's... Ixie has a format for frame level representation of features."
+  },
+  {
+    "start": 447.0,
+    "end": 453.0,
+    "speaker": "SPEAKER_05",
+    "text": "Okay. That you could call... That you would tie into this representation with like an ID."
+  },
+  {
+    "start": 453.0,
+    "end": 458.0,
+    "speaker": "SPEAKER_03",
+    "text": "Right. Or there's a particular way in XML to refer to external resources."
+  },
+  {
+    "start": 458.0,
+    "end": 459.0,
+    "speaker": "SPEAKER_03",
+    "text": "Okay."
+  },
+  {
+    "start": 459.0,
+    "end": 462.0,
+    "speaker": "SPEAKER_03",
+    "text": "So you would say refer to this external file."
+  },
+  {
+    "start": 462.0,
+    "end": 465.0,
+    "speaker": "SPEAKER_03",
+    "text": "So that external file wouldn't be in..."
+  },
+  {
+    "start": 465.0,
+    "end": 469.0,
+    "speaker": "SPEAKER_03",
+    "text": "But what's the advantage of doing that versus just putting it into this format?"
+  },
+  {
+    "start": 469.0,
+    "end": 473.0,
+    "speaker": "SPEAKER_03",
+    "text": "More compact, which I think is better. I mean, if you did it this..."
+  },
+  {
+    "start": 473.0,
+    "end": 474.0,
+    "speaker": "SPEAKER_03",
+    "text": "You did it in a lot of meetings and with..."
+  },
+  {
+    "start": 474.0,
+    "end": 475.0,
+    "speaker": "SPEAKER_03",
+    "text": "You don't want to do it with that."
+  },
+  {
+    "start": 475.0,
+    "end": 479.0,
+    "speaker": "SPEAKER_03",
+    "text": "Anything at frame level you had better encode binary or it's going to be really painful."
+  },
+  {
+    "start": 479.0,
+    "end": 484.0,
+    "speaker": "SPEAKER_01",
+    "text": "Or you just... I mean, I like text formats. You can always..."
+  },
+  {
+    "start": 484.0,
+    "end": 488.0,
+    "speaker": "SPEAKER_01",
+    "text": "And decompress them on the fly if space is really..."
+  },
+  {
+    "start": 488.0,
+    "end": 490.0,
+    "speaker": "SPEAKER_01",
+    "text": "I was thinking the advantage is that we could share this with people."
+  },
+  {
+    "start": 490.0,
+    "end": 495.0,
+    "speaker": "SPEAKER_03",
+    "text": "Well, by talking about one per frame, you're talking about gigabyte-sized files."
+  },
+  {
+    "start": 495.0,
+    "end": 499.0,
+    "speaker": "SPEAKER_03",
+    "text": "You're going to actually run out of space in your file system for one file."
+  },
+  {
+    "start": 499.0,
+    "end": 502.0,
+    "speaker": "SPEAKER_03",
+    "text": "Right? Because you have a two gigabyte limit on most OSs."
+  },
+  {
+    "start": 502.0,
+    "end": 505.0,
+    "speaker": "SPEAKER_01",
+    "text": "I would say, okay, so frame level is probably not a good idea."
+  },
+  {
+    "start": 505.0,
+    "end": 508.0,
+    "speaker": "SPEAKER_01",
+    "text": "But for phone level stuff, it's perfectly..."
+  },
+  {
+    "start": 508.0,
+    "end": 510.0,
+    "speaker": "SPEAKER_01",
+    "text": "Like phones or syllables..."
+  },
+  {
+    "start": 510.0,
+    "end": 513.0,
+    "speaker": "SPEAKER_05",
+    "text": "Phones are every frame, so..."
+  },
+  {
+    "start": 513.0,
+    "end": 517.0,
+    "speaker": "SPEAKER_01",
+    "text": "But most of the frames are actually not speech."
+  },
+  {
+    "start": 517.0,
+    "end": 519.0,
+    "speaker": "SPEAKER_01",
+    "text": "So, you know, people don't..."
+  },
+  {
+    "start": 519.0,
+    "end": 521.0,
+    "speaker": "SPEAKER_01",
+    "text": "Yeah, but we actually..."
+  },
+  {
+    "start": 521.0,
+    "end": 526.0,
+    "speaker": "SPEAKER_01",
+    "text": "The average number of phones in an English word is, I don't know, five maybe?"
+  },
+  {
+    "start": 526.0,
+    "end": 529.0,
+    "speaker": "SPEAKER_01",
+    "text": "So, look at it, number of words times five."
+  },
+  {
+    "start": 529.0,
+    "end": 532.0,
+    "speaker": "SPEAKER_05",
+    "text": "So you mean pause phones take up a lot of the long pause phones."
+  },
+  {
+    "start": 532.0,
+    "end": 533.0,
+    "speaker": "SPEAKER_05",
+    "text": "Yeah, exactly."
+  },
+  {
+    "start": 533.0,
+    "end": 534.0,
+    "speaker": "SPEAKER_05",
+    "text": "Yeah."
+  },
+  {
+    "start": 534.0,
+    "end": 536.0,
+    "speaker": "SPEAKER_05",
+    "text": "Okay, that's true, but you do have to keep them in there."
+  },
+  {
+    "start": 536.0,
+    "end": 539.0,
+    "speaker": "SPEAKER_03",
+    "text": "So I think it's debatable whether you want to do phone level in the same thing."
+  },
+  {
+    "start": 539.0,
+    "end": 543.0,
+    "speaker": "SPEAKER_03",
+    "text": "But I think anything at frame level, even P file is true verbose."
+  },
+  {
+    "start": 543.0,
+    "end": 546.0,
+    "speaker": "SPEAKER_03",
+    "text": "I would use something tighter than P files."
+  },
+  {
+    "start": 546.0,
+    "end": 549.0,
+    "speaker": "SPEAKER_05",
+    "text": "Are you familiar with it? I haven't seen this particular format."
+  },
+  {
+    "start": 549.0,
+    "end": 552.0,
+    "speaker": "SPEAKER_01",
+    "text": "I've used them. I don't know what their structure is."
+  },
+  {
+    "start": 552.0,
+    "end": 557.0,
+    "speaker": "SPEAKER_02",
+    "text": "But P file for each frame is storing a vector of capstroll or PLP values, right?"
+  },
+  {
+    "start": 557.0,
+    "end": 559.0,
+    "speaker": "SPEAKER_03",
+    "text": "It's whatever you want, actually."
+  },
+  {
+    "start": 559.0,
+    "end": 568.0,
+    "speaker": "SPEAKER_03",
+    "text": "So what's nice about the P file, built into it is the concept of frames, utterances, sentences, that sort of thing, that structure."
+  },
+  {
+    "start": 568.0,
+    "end": 573.0,
+    "speaker": "SPEAKER_03",
+    "text": "And then also attached to it is an arbitrary vector of values."
+  },
+  {
+    "start": 573.0,
+    "end": 575.0,
+    "speaker": "SPEAKER_03",
+    "text": "And it can take different types."
+  },
+  {
+    "start": 575.0,
+    "end": 577.0,
+    "speaker": "SPEAKER_03",
+    "text": "So they don't all have to be floats."
+  },
+  {
+    "start": 577.0,
+    "end": 580.0,
+    "speaker": "SPEAKER_03",
+    "text": "You can have integers and you can have doubles and all that sort of stuff."
+  },
+  {
+    "start": 580.0,
+    "end": 582.0,
+    "speaker": "SPEAKER_03",
+    "text": "That sounds about what I..."
+  },
+  {
+    "start": 582.0,
+    "end": 587.0,
+    "speaker": "SPEAKER_03",
+    "text": "Right, and it has a header format that describes it to some extent."
+  },
+  {
+    "start": 587.0,
+    "end": 597.0,
+    "speaker": "SPEAKER_03",
+    "text": "So the only problem with it is it's actually storing the utterance numbers and the frame numbers in the file, even though they're always sequential."
+  },
+  {
+    "start": 597.0,
+    "end": 599.0,
+    "speaker": "SPEAKER_03",
+    "text": "And so it does waste a lot of space."
+  },
+  {
+    "start": 599.0,
+    "end": 602.0,
+    "speaker": "SPEAKER_03",
+    "text": "But it's still a lot tighter than ASCII."
+  },
+  {
+    "start": 602.0,
+    "end": 604.0,
+    "speaker": "SPEAKER_03",
+    "text": "And we have a lot of tools already to deal with it."
+  },
+  {
+    "start": 604.0,
+    "end": 606.0,
+    "speaker": "SPEAKER_05",
+    "text": "Okay, is there some documentation?"
+  },
+  {
+    "start": 606.0,
+    "end": 608.0,
+    "speaker": "SPEAKER_05",
+    "text": "Yeah, there's a ton of it."
+  },
+  {
+    "start": 608.0,
+    "end": 611.0,
+    "speaker": "SPEAKER_03",
+    "text": "Man pages and source code and me."
+  },
+  {
+    "start": 611.0,
+    "end": 613.0,
+    "speaker": "SPEAKER_03",
+    "text": "I mean, that sounds good."
+  },
+  {
+    "start": 613.0,
+    "end": 621.0,
+    "speaker": "SPEAKER_05",
+    "text": "I was just looking for something... I'm not a database person, but something sort of standard enough that, you know, if we start using this, we can give it out, other people can work on it."
+  },
+  {
+    "start": 621.0,
+    "end": 622.0,
+    "speaker": "SPEAKER_05",
+    "text": "Yeah, it's not standard."
+  },
+  {
+    "start": 622.0,
+    "end": 624.0,
+    "speaker": "SPEAKER_03",
+    "text": "I mean, it's something that we developed at ICSI."
+  },
+  {
+    "start": 624.0,
+    "end": 626.0,
+    "speaker": "SPEAKER_03",
+    "text": "But..."
+  },
+  {
+    "start": 626.0,
+    "end": 628.0,
+    "speaker": "SPEAKER_05",
+    "text": "But it's been used here."
+  },
+  {
+    "start": 628.0,
+    "end": 634.0,
+    "speaker": "SPEAKER_03",
+    "text": "It's been used here and we have a well configured system that you can distribute for free."
+  },
+  {
+    "start": 634.0,
+    "end": 640.0,
+    "speaker": "SPEAKER_02",
+    "text": "I mean, it must be the equivalent of whatever you guys use to store your computed features in, right?"
+  },
+  {
+    "start": 640.0,
+    "end": 646.0,
+    "speaker": "SPEAKER_01",
+    "text": "Yeah, we have... Actually, we use a generalization of the sphere format."
+  },
+  {
+    "start": 646.0,
+    "end": 652.0,
+    "speaker": "SPEAKER_01",
+    "text": "But, yeah, so there's something like that."
+  },
+  {
+    "start": 652.0,
+    "end": 653.0,
+    "speaker": "SPEAKER_01",
+    "text": "I think..."
+  },
+  {
+    "start": 653.0,
+    "end": 655.0,
+    "speaker": "SPEAKER_03",
+    "text": "What does HDK do for features?"
+  },
+  {
+    "start": 655.0,
+    "end": 657.0,
+    "speaker": "SPEAKER_03",
+    "text": "Or does it even have a concept of features?"
+  },
+  {
+    "start": 657.0,
+    "end": 660.0,
+    "speaker": "SPEAKER_01",
+    "text": "I mean, Entropic has their own feature format."
+  },
+  {
+    "start": 660.0,
+    "end": 664.0,
+    "speaker": "SPEAKER_01",
+    "text": "It's called like SD or something like that."
+  },
+  {
+    "start": 664.0,
+    "end": 667.0,
+    "speaker": "SPEAKER_03",
+    "text": "I'm just wondering, would it be worthwhile to use that instead?"
+  },
+  {
+    "start": 667.0,
+    "end": 669.0,
+    "speaker": "SPEAKER_05",
+    "text": "Yeah, this is exactly a good decision."
+  },
+  {
+    "start": 669.0,
+    "end": 673.0,
+    "speaker": "SPEAKER_02",
+    "text": "People don't typically share this kind of stuff, right?"
+  },
+  {
+    "start": 673.0,
+    "end": 674.0,
+    "speaker": "SPEAKER_02",
+    "text": "They generate their own."
+  },
+  {
+    "start": 674.0,
+    "end": 677.0,
+    "speaker": "SPEAKER_05",
+    "text": "Actually, I just..."
+  },
+  {
+    "start": 677.0,
+    "end": 684.0,
+    "speaker": "SPEAKER_05",
+    "text": "We've done this stuff on prosotics and three or four places have asked for those prosotic files and we just have an ASCII."
+  },
+  {
+    "start": 684.0,
+    "end": 692.0,
+    "speaker": "SPEAKER_05",
+    "text": "We have a frame by frame, which is fine, but it gets unwieldy to go in and query these files with really huge files."
+  },
+  {
+    "start": 692.0,
+    "end": 693.0,
+    "speaker": "SPEAKER_05",
+    "text": "Right."
+  },
+  {
+    "start": 693.0,
+    "end": 694.0,
+    "speaker": "SPEAKER_05",
+    "text": "And we could do it."
+  },
+  {
+    "start": 694.0,
+    "end": 695.0,
+    "speaker": "SPEAKER_05",
+    "text": "I was just thinking if there's something..."
+  },
+  {
+    "start": 695.0,
+    "end": 696.0,
+    "speaker": "SPEAKER_05",
+    "text": "And again, if you have a..."
+  },
+  {
+    "start": 696.0,
+    "end": 697.0,
+    "speaker": "SPEAKER_05",
+    "text": "Where all the frame values are."
+  },
+  {
+    "start": 697.0,
+    "end": 701.0,
+    "speaker": "SPEAKER_03",
+    "text": "If you have a two hour long meeting, that's gonna..."
+  },
+  {
+    "start": 701.0,
+    "end": 702.0,
+    "speaker": "SPEAKER_03",
+    "text": "They're quite large."
+  },
+  {
+    "start": 702.0,
+    "end": 703.0,
+    "speaker": "SPEAKER_05",
+    "text": "Yeah, I mean, they've been enormous."
+  },
+  {
+    "start": 703.0,
+    "end": 706.0,
+    "speaker": "SPEAKER_05",
+    "text": "These are for ten minute switchboard conversations."
+  },
+  {
+    "start": 706.0,
+    "end": 707.0,
+    "speaker": "SPEAKER_05",
+    "text": "Right."
+  },
+  {
+    "start": 707.0,
+    "end": 708.0,
+    "speaker": "SPEAKER_05",
+    "text": "So it's doable."
+  },
+  {
+    "start": 708.0,
+    "end": 713.0,
+    "speaker": "SPEAKER_05",
+    "text": "It's just that you can only store a feature vector at frame by frame and it doesn't have any kind of..."
+  },
+  {
+    "start": 714.0,
+    "end": 722.0,
+    "speaker": "SPEAKER_02",
+    "text": "Is the sharing part of this a pretty important consideration or does that just sort of a nice thing to have?"
+  },
+  {
+    "start": 722.0,
+    "end": 736.0,
+    "speaker": "SPEAKER_05",
+    "text": "I don't know enough about what we're gonna do with the data, but I thought it would be good to get something that other people can use or adopt for their own kinds of encoding."
+  },
+  {
+    "start": 737.0,
+    "end": 740.0,
+    "speaker": "SPEAKER_05",
+    "text": "We have to make some decision about what to do."
+  },
+  {
+    "start": 740.0,
+    "end": 741.0,
+    "speaker": "SPEAKER_05",
+    "text": "Yeah."
+  },
+  {
+    "start": 741.0,
+    "end": 748.0,
+    "speaker": "SPEAKER_05",
+    "text": "And especially for the prosody work, what it ends up being is you get features from the signal and of course those change every time your alignments change."
+  },
+  {
+    "start": 748.0,
+    "end": 755.0,
+    "speaker": "SPEAKER_05",
+    "text": "So you rerun and recognize you wanna recompute your features and then keep the database up to date."
+  },
+  {
+    "start": 755.0,
+    "end": 756.0,
+    "speaker": "SPEAKER_05",
+    "text": "Right."
+  },
+  {
+    "start": 756.0,
+    "end": 760.0,
+    "speaker": "SPEAKER_05",
+    "text": "Or you change a word or you change a utterance boundary segment, which is gonna happen a lot."
+  },
+  {
+    "start": 760.0,
+    "end": 771.0,
+    "speaker": "SPEAKER_05",
+    "text": "And so I wanted something where all of this can be done in an elegant way and that if somebody wants to try something or computes something else, that it can be done flexibly."
+  },
+  {
+    "start": 771.0,
+    "end": 773.0,
+    "speaker": "SPEAKER_05",
+    "text": "It doesn't have to be pretty."
+  },
+  {
+    "start": 773.0,
+    "end": 777.0,
+    "speaker": "UNKNOWN",
+    "text": "It just has to be easy to use."
+  },
+  {
+    "start": 777.0,
+    "end": 785.0,
+    "speaker": "SPEAKER_03",
+    "text": "Yeah, the other thing, we should look at Atlas, the NIST thing and see if they have anything at that level."
+  },
+  {
+    "start": 785.0,
+    "end": 789.0,
+    "speaker": "SPEAKER_03",
+    "text": "I mean, I'm not sure what to do about this with Atlas because they chose a different route."
+  },
+  {
+    "start": 789.0,
+    "end": 792.0,
+    "speaker": "SPEAKER_03",
+    "text": "I chose something that there are sort of two choices."
+  },
+  {
+    "start": 792.0,
+    "end": 800.0,
+    "speaker": "SPEAKER_03",
+    "text": "Your file format can know about, know that you're talking about language and speech, which is what I chose in time."
+  },
+  {
+    "start": 800.0,
+    "end": 803.0,
+    "speaker": "SPEAKER_03",
+    "text": "Or your file format can just be a graph representation."
+  },
+  {
+    "start": 803.0,
+    "end": 806.0,
+    "speaker": "SPEAKER_03",
+    "text": "And then the application has to impose the structure on top."
+  },
+  {
+    "start": 806.0,
+    "end": 813.0,
+    "speaker": "SPEAKER_03",
+    "text": "So what it looked like Atlas chose is they chose the other way, which was their file format is just nodes and links."
+  },
+  {
+    "start": 813.0,
+    "end": 816.0,
+    "speaker": "SPEAKER_03",
+    "text": "And you have to interpret what they mean yourself."
+  },
+  {
+    "start": 816.0,
+    "end": 818.0,
+    "speaker": "SPEAKER_05",
+    "text": "And why did you not choose that?"
+  },
+  {
+    "start": 818.0,
+    "end": 823.0,
+    "speaker": "SPEAKER_03",
+    "text": "Because I knew that we were doing speech and I thought it was better if you're looking at a raw file"
+  },
+  {
+    "start": 823.0,
+    "end": 828.0,
+    "speaker": "SPEAKER_03",
+    "text": "to be for the tags to say it's an utterance as opposed to the tag to say it's a link."
+  },
+  {
+    "start": 828.0,
+    "end": 831.0,
+    "speaker": "SPEAKER_05",
+    "text": "Okay, but other than that, are they compatible?"
+  },
+  {
+    "start": 831.0,
+    "end": 832.0,
+    "speaker": "SPEAKER_05",
+    "text": "I mean, you could sort of..."
+  },
+  {
+    "start": 832.0,
+    "end": 833.0,
+    "speaker": "SPEAKER_03",
+    "text": "Yeah, they're reasonably compatible."
+  },
+  {
+    "start": 833.0,
+    "end": 835.0,
+    "speaker": "SPEAKER_03",
+    "text": "I mean, you could probably translate between them."
+  },
+  {
+    "start": 835.0,
+    "end": 836.0,
+    "speaker": "SPEAKER_03",
+    "text": "Yeah, that's right."
+  },
+  {
+    "start": 836.0,
+    "end": 841.0,
+    "speaker": "SPEAKER_03",
+    "text": "So, well, the other thing is if we choose to use Atlas, which maybe we should just do,"
+  },
+  {
+    "start": 841.0,
+    "end": 844.0,
+    "speaker": "SPEAKER_03",
+    "text": "we should just throw this out before we invest a lot of time in it."
+  },
+  {
+    "start": 844.0,
+    "end": 847.0,
+    "speaker": "SPEAKER_05",
+    "text": "So this is what the meeting is about, just sort of how to..."
+  },
+  {
+    "start": 847.0,
+    "end": 851.0,
+    "speaker": "SPEAKER_05",
+    "text": "Because we need to come up with a database like this just to do our work."
+  },
+  {
+    "start": 851.0,
+    "end": 855.0,
+    "speaker": "SPEAKER_05",
+    "text": "And I actually don't care as long as it's something useful to other people, what we choose."
+  },
+  {
+    "start": 855.0,
+    "end": 857.0,
+    "speaker": "SPEAKER_05",
+    "text": "So maybe it's..."
+  },
+  {
+    "start": 857.0,
+    "end": 860.0,
+    "speaker": "SPEAKER_05",
+    "text": "You don't have any idea of how to choose because I don't."
+  },
+  {
+    "start": 860.0,
+    "end": 861.0,
+    "speaker": "UNKNOWN",
+    "text": "Yeah."
+  },
+  {
+    "start": 861.0,
+    "end": 864.0,
+    "speaker": "SPEAKER_03",
+    "text": "I chose this for a couple of reasons."
+  },
+  {
+    "start": 864.0,
+    "end": 866.0,
+    "speaker": "SPEAKER_03",
+    "text": "One of them is that it's easy to parse."
+  },
+  {
+    "start": 866.0,
+    "end": 868.0,
+    "speaker": "SPEAKER_03",
+    "text": "You don't need a full XML parser."
+  },
+  {
+    "start": 868.0,
+    "end": 871.0,
+    "speaker": "SPEAKER_03",
+    "text": "It's very easy to just drag a Perl script to parse it."
+  },
+  {
+    "start": 871.0,
+    "end": 874.0,
+    "speaker": "SPEAKER_01",
+    "text": "As long as each tag is on one line."
+  },
+  {
+    "start": 874.0,
+    "end": 876.0,
+    "speaker": "SPEAKER_03",
+    "text": "Exactly, exactly, which I always do."
+  },
+  {
+    "start": 876.0,
+    "end": 880.0,
+    "speaker": "SPEAKER_05",
+    "text": "And you can have as much information in the tag as you want, right?"
+  },
+  {
+    "start": 880.0,
+    "end": 882.0,
+    "speaker": "SPEAKER_03",
+    "text": "Well, I have it structured, right?"
+  },
+  {
+    "start": 882.0,
+    "end": 886.0,
+    "speaker": "SPEAKER_03",
+    "text": "So each tag has only particular items that it can take."
+  },
+  {
+    "start": 886.0,
+    "end": 890.0,
+    "speaker": "SPEAKER_05",
+    "text": "But you can add to those structures if you..."
+  },
+  {
+    "start": 890.0,
+    "end": 892.0,
+    "speaker": "SPEAKER_03",
+    "text": "If you have more information."
+  },
+  {
+    "start": 892.0,
+    "end": 896.0,
+    "speaker": "SPEAKER_03",
+    "text": "So what NIST would say is that instead of doing this, you would say something like link..."
+  },
+  {
+    "start": 897.0,
+    "end": 905.0,
+    "speaker": "SPEAKER_03",
+    "text": "Start equals some node ID and equals some other node ID."
+  },
+  {
+    "start": 905.0,
+    "end": 909.0,
+    "speaker": "SPEAKER_03",
+    "text": "And then type would be utterance."
+  },
+  {
+    "start": 909.0,
+    "end": 912.0,
+    "speaker": "UNKNOWN",
+    "text": "Yeah, so it's very similar."
+  },
+  {
+    "start": 912.0,
+    "end": 918.0,
+    "speaker": "SPEAKER_05",
+    "text": "So why would it be a waste to do it this way if it's similar enough that we can always translate it?"
+  },
+  {
+    "start": 918.0,
+    "end": 919.0,
+    "speaker": "SPEAKER_05",
+    "text": "It probably wouldn't be a waste."
+  },
+  {
+    "start": 919.0,
+    "end": 923.0,
+    "speaker": "SPEAKER_02",
+    "text": "It would mean that at some point if we wanted to switch, we'd just have to translate."
+  },
+  {
+    "start": 923.0,
+    "end": 925.0,
+    "speaker": "SPEAKER_02",
+    "text": "But that's..."
+  },
+  {
+    "start": 925.0,
+    "end": 927.0,
+    "speaker": "SPEAKER_02",
+    "text": "I don't think that's a big deal."
+  },
+  {
+    "start": 927.0,
+    "end": 929.0,
+    "speaker": "SPEAKER_03",
+    "text": "They're developing a big infrastructure."
+  },
+  {
+    "start": 929.0,
+    "end": 935.0,
+    "speaker": "SPEAKER_03",
+    "text": "And so it seems to me that if we want to use that, we might as well go directly to what they're doing rather than..."
+  },
+  {
+    "start": 935.0,
+    "end": 938.0,
+    "speaker": "SPEAKER_01",
+    "text": "Yeah, see that's the question."
+  },
+  {
+    "start": 938.0,
+    "end": 940.0,
+    "speaker": "SPEAKER_02",
+    "text": "I mean, how stable is there?"
+  },
+  {
+    "start": 940.0,
+    "end": 941.0,
+    "speaker": "SPEAKER_02",
+    "text": "Are they ready to go?"
+  },
+  {
+    "start": 941.0,
+    "end": 942.0,
+    "speaker": "SPEAKER_03",
+    "text": "I looked at it..."
+  },
+  {
+    "start": 942.0,
+    "end": 945.0,
+    "speaker": "SPEAKER_03",
+    "text": "The last time I looked at it was a while ago, probably a year ago."
+  },
+  {
+    "start": 945.0,
+    "end": 948.0,
+    "speaker": "SPEAKER_03",
+    "text": "When we first started talking about this."
+  },
+  {
+    "start": 948.0,
+    "end": 952.0,
+    "speaker": "SPEAKER_03",
+    "text": "And at that time, at least, it was still not very complete."
+  },
+  {
+    "start": 952.0,
+    "end": 957.0,
+    "speaker": "SPEAKER_03",
+    "text": "And so, specifically, they didn't have any external format representation at that time."
+  },
+  {
+    "start": 957.0,
+    "end": 963.0,
+    "speaker": "SPEAKER_03",
+    "text": "They just had the sort of conceptual node annotated transcription graph, which I really liked."
+  },
+  {
+    "start": 963.0,
+    "end": 965.0,
+    "speaker": "SPEAKER_03",
+    "text": "And that's exactly what this stuff is based on."
+  },
+  {
+    "start": 965.0,
+    "end": 972.0,
+    "speaker": "SPEAKER_03",
+    "text": "Since then, they've developed their own external file format, which is this sort of thing."
+  },
+  {
+    "start": 972.0,
+    "end": 976.0,
+    "speaker": "SPEAKER_03",
+    "text": "And apparently, they've also developed a lot of tools, but I haven't looked at them."
+  },
+  {
+    "start": 976.0,
+    "end": 977.0,
+    "speaker": "SPEAKER_03",
+    "text": "Maybe I should."
+  },
+  {
+    "start": 977.0,
+    "end": 980.0,
+    "speaker": "SPEAKER_05",
+    "text": "Maybe would the tools run on something like this?"
+  },
+  {
+    "start": 980.0,
+    "end": 982.0,
+    "speaker": "SPEAKER_05",
+    "text": "If you can translate them in any way?"
+  },
+  {
+    "start": 982.0,
+    "end": 984.0,
+    "speaker": "SPEAKER_03",
+    "text": "I mean, I guess that's the question."
+  },
+  {
+    "start": 984.0,
+    "end": 988.0,
+    "speaker": "SPEAKER_03",
+    "text": "What would worry me is that maybe we might miss a little detail."
+  },
+  {
+    "start": 988.0,
+    "end": 991.0,
+    "speaker": "SPEAKER_03",
+    "text": "That would make it very difficult to translate from one to the other."
+  },
+  {
+    "start": 991.0,
+    "end": 993.0,
+    "speaker": "SPEAKER_01",
+    "text": "They're conceptually close."
+  },
+  {
+    "start": 993.0,
+    "end": 999.0,
+    "speaker": "SPEAKER_01",
+    "text": "And they already have or will have tools that everybody else will be using."
+  },
+  {
+    "start": 999.0,
+    "end": 1000.0,
+    "speaker": "SPEAKER_01",
+    "text": "Yeah, we might as well."
+  },
+  {
+    "start": 1000.0,
+    "end": 1004.0,
+    "speaker": "SPEAKER_01",
+    "text": "It would be crazy to do something separate."
+  },
+  {
+    "start": 1004.0,
+    "end": 1005.0,
+    "speaker": "SPEAKER_03",
+    "text": "Yeah."
+  },
+  {
+    "start": 1005.0,
+    "end": 1007.0,
+    "speaker": "SPEAKER_03",
+    "text": "So I'll take a closer look at it."
+  },
+  {
+    "start": 1007.0,
+    "end": 1011.0,
+    "speaker": "SPEAKER_05",
+    "text": "That would really be the question is just what you feel is in the long run the best thing."
+  },
+  {
+    "start": 1011.0,
+    "end": 1019.0,
+    "speaker": "SPEAKER_05",
+    "text": "Because once we start sort of doing this, we don't actually have enough time to probably have to rehash it out again."
+  },
+  {
+    "start": 1019.0,
+    "end": 1026.0,
+    "speaker": "SPEAKER_03",
+    "text": "The other thing, the other way that I sort of established this was as easy translation to and from the transcriber format."
+  },
+  {
+    "start": 1026.0,
+    "end": 1027.0,
+    "speaker": "SPEAKER_03",
+    "text": "Right."
+  },
+  {
+    "start": 1027.0,
+    "end": 1028.0,
+    "speaker": "SPEAKER_03",
+    "text": "Right."
+  },
+  {
+    "start": 1028.0,
+    "end": 1029.0,
+    "speaker": "SPEAKER_03",
+    "text": "But..."
+  },
+  {
+    "start": 1029.0,
+    "end": 1030.0,
+    "speaker": "SPEAKER_05",
+    "text": "I mean, I like this."
+  },
+  {
+    "start": 1030.0,
+    "end": 1034.0,
+    "speaker": "SPEAKER_05",
+    "text": "This is sort of intuitively easy to actually read as easy as it could be."
+  },
+  {
+    "start": 1034.0,
+    "end": 1040.0,
+    "speaker": "SPEAKER_05",
+    "text": "But I suppose that as long as they have a type here that specifies..."
+  },
+  {
+    "start": 1040.0,
+    "end": 1042.0,
+    "speaker": "UNKNOWN",
+    "text": "It's almost the same."
+  },
+  {
+    "start": 1042.0,
+    "end": 1047.0,
+    "speaker": "SPEAKER_03",
+    "text": "The point is with this though is that you can't really add any supplementary information."
+  },
+  {
+    "start": 1047.0,
+    "end": 1048.0,
+    "speaker": "SPEAKER_03",
+    "text": "Right."
+  },
+  {
+    "start": 1048.0,
+    "end": 1050.0,
+    "speaker": "SPEAKER_03",
+    "text": "So if you suddenly decide that you want..."
+  },
+  {
+    "start": 1050.0,
+    "end": 1051.0,
+    "speaker": "SPEAKER_03",
+    "text": "You have to make a different type."
+  },
+  {
+    "start": 1051.0,
+    "end": 1052.0,
+    "speaker": "SPEAKER_05",
+    "text": "Yeah."
+  },
+  {
+    "start": 1052.0,
+    "end": 1053.0,
+    "speaker": "SPEAKER_03",
+    "text": "You'd have to make a different type."
+  },
+  {
+    "start": 1053.0,
+    "end": 1062.0,
+    "speaker": "SPEAKER_05",
+    "text": "So, well, if you look at it, and I guess in my mind, I don't know enough, Jane, would know better about the types of annotations."
+  },
+  {
+    "start": 1063.0,
+    "end": 1065.0,
+    "speaker": "SPEAKER_05",
+    "text": "But I imagine that those are things that would..."
+  },
+  {
+    "start": 1065.0,
+    "end": 1068.0,
+    "speaker": "SPEAKER_05",
+    "text": "Well, you guys mentioned this, that could span any..."
+  },
+  {
+    "start": 1068.0,
+    "end": 1070.0,
+    "speaker": "SPEAKER_05",
+    "text": "It could be in its own channel."
+  },
+  {
+    "start": 1070.0,
+    "end": 1073.0,
+    "speaker": "SPEAKER_05",
+    "text": "It could span time boundaries of any type."
+  },
+  {
+    "start": 1073.0,
+    "end": 1076.0,
+    "speaker": "SPEAKER_05",
+    "text": "It could be instantaneous, things like that."
+  },
+  {
+    "start": 1076.0,
+    "end": 1081.0,
+    "speaker": "SPEAKER_05",
+    "text": "And then from the recognition side, we have backtraces at the phone level."
+  },
+  {
+    "start": 1081.0,
+    "end": 1084.0,
+    "speaker": "SPEAKER_05",
+    "text": "If we can handle that, it could handle states or whatever."
+  },
+  {
+    "start": 1084.0,
+    "end": 1091.0,
+    "speaker": "SPEAKER_05",
+    "text": "And then at the prosy level, we have frame sort of like extra feature files."
+  },
+  {
+    "start": 1091.0,
+    "end": 1093.0,
+    "speaker": "SPEAKER_05",
+    "text": "Like these P files or anything like that."
+  },
+  {
+    "start": 1093.0,
+    "end": 1095.0,
+    "speaker": "SPEAKER_05",
+    "text": "And that's sort of the world of things that I..."
+  },
+  {
+    "start": 1095.0,
+    "end": 1098.0,
+    "speaker": "SPEAKER_05",
+    "text": "And then we have the aligned channels very close."
+  },
+  {
+    "start": 1098.0,
+    "end": 1101.0,
+    "speaker": "SPEAKER_01",
+    "text": "It seems to me you want to keep the frame level stuff separate."
+  },
+  {
+    "start": 1101.0,
+    "end": 1103.0,
+    "speaker": "SPEAKER_01",
+    "text": "Yeah, I definitely agree."
+  },
+  {
+    "start": 1103.0,
+    "end": 1108.0,
+    "speaker": "SPEAKER_05",
+    "text": "And I wanted to find actually a nicer format or maybe a more compact format than what we used before."
+  },
+  {
+    "start": 1108.0,
+    "end": 1113.0,
+    "speaker": "SPEAKER_05",
+    "text": "Just because you've got 10 channels or whatever and two hours of a meeting."
+  },
+  {
+    "start": 1113.0,
+    "end": 1114.0,
+    "speaker": "SPEAKER_05",
+    "text": "It's huge."
+  },
+  {
+    "start": 1114.0,
+    "end": 1121.0,
+    "speaker": "SPEAKER_01",
+    "text": "Now, how would you represent multiple speakers in this framework?"
+  },
+  {
+    "start": 1121.0,
+    "end": 1125.0,
+    "speaker": "SPEAKER_01",
+    "text": "Where you would just represent them as you would have like a speaker tag or something?"
+  },
+  {
+    "start": 1125.0,
+    "end": 1128.0,
+    "speaker": "SPEAKER_03",
+    "text": "There's a speaker tag up at the top which identifies them."
+  },
+  {
+    "start": 1128.0,
+    "end": 1133.0,
+    "speaker": "SPEAKER_03",
+    "text": "And then the way I had it is each churn or each utterance, I don't even remember now,"
+  },
+  {
+    "start": 1133.0,
+    "end": 1136.0,
+    "speaker": "SPEAKER_03",
+    "text": "had a speaker ID tag attached to it."
+  },
+  {
+    "start": 1136.0,
+    "end": 1137.0,
+    "speaker": "SPEAKER_03",
+    "text": "Okay."
+  },
+  {
+    "start": 1137.0,
+    "end": 1143.0,
+    "speaker": "SPEAKER_03",
+    "text": "In this format, you would have a different tag, which would be linked to the link."
+  },
+  {
+    "start": 1144.0,
+    "end": 1150.0,
+    "speaker": "SPEAKER_03",
+    "text": "So somewhere else you would have another thing that would be..."
+  },
+  {
+    "start": 1150.0,
+    "end": 1153.0,
+    "speaker": "SPEAKER_03",
+    "text": "Let's see, would it be a node or a link?"
+  },
+  {
+    "start": 1153.0,
+    "end": 1157.0,
+    "speaker": "SPEAKER_03",
+    "text": "And so this one would have an ID."
+  },
+  {
+    "start": 1157.0,
+    "end": 1161.0,
+    "speaker": "SPEAKER_03",
+    "text": "It's linked 74 or something like that."
+  },
+  {
+    "start": 1161.0,
+    "end": 1172.0,
+    "speaker": "SPEAKER_03",
+    "text": "And then somewhere up here you would have a link that was referencing L74 and had speaker."
+  },
+  {
+    "start": 1173.0,
+    "end": 1176.0,
+    "speaker": "SPEAKER_03",
+    "text": "Actually, the channel I think that..."
+  },
+  {
+    "start": 1176.0,
+    "end": 1179.0,
+    "speaker": "SPEAKER_05",
+    "text": "The channel is what the channel is output."
+  },
+  {
+    "start": 1179.0,
+    "end": 1180.0,
+    "speaker": "SPEAKER_05",
+    "text": "This isn't quite right."
+  },
+  {
+    "start": 1180.0,
+    "end": 1181.0,
+    "speaker": "SPEAKER_05",
+    "text": "I have to look at it again."
+  },
+  {
+    "start": 1181.0,
+    "end": 1190.0,
+    "speaker": "SPEAKER_01",
+    "text": "But so how in the NIST format do we express a hierarchical relationship between say an utterance and the words within it?"
+  },
+  {
+    "start": 1190.0,
+    "end": 1197.0,
+    "speaker": "SPEAKER_01",
+    "text": "So how do you tell that these are the words that belong to that utterance?"
+  },
+  {
+    "start": 1197.0,
+    "end": 1205.0,
+    "speaker": "SPEAKER_03",
+    "text": "You would have another structure lower down than this that would be saying they're all belonging to this ID."
+  },
+  {
+    "start": 1205.0,
+    "end": 1209.0,
+    "speaker": "SPEAKER_02",
+    "text": "So each thing refers to the utterance that it belongs to?"
+  },
+  {
+    "start": 1209.0,
+    "end": 1210.0,
+    "speaker": "SPEAKER_02",
+    "text": "Right."
+  },
+  {
+    "start": 1210.0,
+    "end": 1213.0,
+    "speaker": "SPEAKER_03",
+    "text": "And each utterance could refer to a turn."
+  },
+  {
+    "start": 1213.0,
+    "end": 1216.0,
+    "speaker": "SPEAKER_03",
+    "text": "And each turn could refer to something higher up."
+  },
+  {
+    "start": 1216.0,
+    "end": 1218.0,
+    "speaker": "SPEAKER_05",
+    "text": "What if you actually have..."
+  },
+  {
+    "start": 1218.0,
+    "end": 1225.0,
+    "speaker": "SPEAKER_05",
+    "text": "So right now what you have as utterance, the closest thing that comes out of the channelized is the stuff between the segment boundaries"
+  },
+  {
+    "start": 1225.0,
+    "end": 1229.0,
+    "speaker": "SPEAKER_05",
+    "text": "that the transcribers put in or that Tilo put in."
+  },
+  {
+    "start": 1229.0,
+    "end": 1231.0,
+    "speaker": "SPEAKER_05",
+    "text": "Which may or may not actually be..."
+  },
+  {
+    "start": 1231.0,
+    "end": 1236.0,
+    "speaker": "SPEAKER_05",
+    "text": "It's usually not the beginning and end of a sentence."
+  },
+  {
+    "start": 1236.0,
+    "end": 1237.0,
+    "speaker": "SPEAKER_05",
+    "text": "Well that's why I didn't call it sentence."
+  },
+  {
+    "start": 1237.0,
+    "end": 1238.0,
+    "speaker": "SPEAKER_05",
+    "text": "Right."
+  },
+  {
+    "start": 1238.0,
+    "end": 1240.0,
+    "speaker": "SPEAKER_05",
+    "text": "So it's like a segment or something."
+  },
+  {
+    "start": 1240.0,
+    "end": 1247.0,
+    "speaker": "SPEAKER_05",
+    "text": "So I mean I assume this is possible that if you have someone annotates the punctuation or whatever when they transcribe,"
+  },
+  {
+    "start": 1247.0,
+    "end": 1253.0,
+    "speaker": "SPEAKER_05",
+    "text": "you can say from the beginning of the sentence to the end of the sentence from the annotations,"
+  },
+  {
+    "start": 1253.0,
+    "end": 1260.0,
+    "speaker": "SPEAKER_05",
+    "text": "this is a unit even though it's only a unit by virtue of the annotations at the word level."
+  },
+  {
+    "start": 1260.0,
+    "end": 1261.0,
+    "speaker": "SPEAKER_05",
+    "text": "Sure."
+  },
+  {
+    "start": 1261.0,
+    "end": 1263.0,
+    "speaker": "SPEAKER_05",
+    "text": "I mean so you would have yet another tag."
+  },
+  {
+    "start": 1263.0,
+    "end": 1264.0,
+    "speaker": "SPEAKER_05",
+    "text": "That would be a tag somehow."
+  },
+  {
+    "start": 1264.0,
+    "end": 1266.0,
+    "speaker": "SPEAKER_03",
+    "text": "You'd have another tag which says this is a type sentence."
+  },
+  {
+    "start": 1266.0,
+    "end": 1267.0,
+    "speaker": "SPEAKER_03",
+    "text": "Okay."
+  },
+  {
+    "start": 1267.0,
+    "end": 1271.0,
+    "speaker": "SPEAKER_05",
+    "text": "But it's just not overtly in the..."
+  },
+  {
+    "start": 1271.0,
+    "end": 1274.0,
+    "speaker": "SPEAKER_05",
+    "text": "Because this is exactly the kind of..."
+  },
+  {
+    "start": 1274.0,
+    "end": 1277.0,
+    "speaker": "SPEAKER_05",
+    "text": "I think that should be possible as long as the..."
+  },
+  {
+    "start": 1278.0,
+    "end": 1284.0,
+    "speaker": "SPEAKER_05",
+    "text": "But what I don't understand is where in this type of file that would be expressed."
+  },
+  {
+    "start": 1284.0,
+    "end": 1285.0,
+    "speaker": "UNKNOWN",
+    "text": "Right."
+  },
+  {
+    "start": 1285.0,
+    "end": 1287.0,
+    "speaker": "SPEAKER_03",
+    "text": "You would have another tag somewhere."
+  },
+  {
+    "start": 1287.0,
+    "end": 1289.0,
+    "speaker": "SPEAKER_03",
+    "text": "Well there are two ways of doing it."
+  },
+  {
+    "start": 1289.0,
+    "end": 1291.0,
+    "speaker": "SPEAKER_05",
+    "text": "It's floating before the sentence or floating after the sentence."
+  },
+  {
+    "start": 1291.0,
+    "end": 1297.0,
+    "speaker": "SPEAKER_03",
+    "text": "You could have some sort of link type equal sentence."
+  },
+  {
+    "start": 1297.0,
+    "end": 1300.0,
+    "speaker": "SPEAKER_03",
+    "text": "And ID is S whatever."
+  },
+  {
+    "start": 1300.0,
+    "end": 1304.0,
+    "speaker": "SPEAKER_03",
+    "text": "And then lower down you could have an utterance."
+  },
+  {
+    "start": 1304.0,
+    "end": 1307.0,
+    "speaker": "SPEAKER_03",
+    "text": "The type is utterance equals utterance."
+  },
+  {
+    "start": 1307.0,
+    "end": 1309.0,
+    "speaker": "SPEAKER_03",
+    "text": "And you could either say that..."
+  },
+  {
+    "start": 1309.0,
+    "end": 1311.0,
+    "speaker": "SPEAKER_03",
+    "text": "No I don't know."
+  },
+  {
+    "start": 1311.0,
+    "end": 1312.0,
+    "speaker": "SPEAKER_01",
+    "text": "I take that back."
+  },
+  {
+    "start": 1312.0,
+    "end": 1313.0,
+    "speaker": "SPEAKER_01",
+    "text": "So here's the thing."
+  },
+  {
+    "start": 1313.0,
+    "end": 1316.0,
+    "speaker": "SPEAKER_03",
+    "text": "Can you say that this is..."
+  },
+  {
+    "start": 1316.0,
+    "end": 1319.0,
+    "speaker": "SPEAKER_03",
+    "text": "You would just have a part of this or do you say this is part of this?"
+  },
+  {
+    "start": 1319.0,
+    "end": 1320.0,
+    "speaker": "SPEAKER_03",
+    "text": "I think..."
+  },
+  {
+    "start": 1320.0,
+    "end": 1321.0,
+    "speaker": "SPEAKER_03",
+    "text": "You would refer up to the sentence."
+  },
+  {
+    "start": 1321.0,
+    "end": 1323.0,
+    "speaker": "SPEAKER_03",
+    "text": "They're actually overlapping each other sort of."
+  },
+  {
+    "start": 1323.0,
+    "end": 1330.0,
+    "speaker": "SPEAKER_01",
+    "text": "The thing is that something may be a part of one thing for one purpose and another thing for another purpose."
+  },
+  {
+    "start": 1330.0,
+    "end": 1333.0,
+    "speaker": "SPEAKER_05",
+    "text": "You have to have another type then I guess."
+  },
+  {
+    "start": 1333.0,
+    "end": 1338.0,
+    "speaker": "SPEAKER_03",
+    "text": "Well I think I had better look at it again because I'm..."
+  },
+  {
+    "start": 1338.0,
+    "end": 1339.0,
+    "speaker": "SPEAKER_03",
+    "text": "So for instance..."
+  },
+  {
+    "start": 1339.0,
+    "end": 1341.0,
+    "speaker": "SPEAKER_03",
+    "text": "There's one more level of indirection that I'm forgetting."
+  },
+  {
+    "start": 1341.0,
+    "end": 1347.0,
+    "speaker": "SPEAKER_01",
+    "text": "So once you have a word sequence and you have two different segmentations of that same word sequence."
+  },
+  {
+    "start": 1347.0,
+    "end": 1354.0,
+    "speaker": "UNKNOWN",
+    "text": "Say one segmentation is in terms of sentences."
+  },
+  {
+    "start": 1354.0,
+    "end": 1360.0,
+    "speaker": "SPEAKER_01",
+    "text": "And another segmentation is in terms of I don't know, prosodic phrases."
+  },
+  {
+    "start": 1360.0,
+    "end": 1363.0,
+    "speaker": "SPEAKER_01",
+    "text": "And let's say that they don't nest."
+  },
+  {
+    "start": 1363.0,
+    "end": 1368.0,
+    "speaker": "SPEAKER_03",
+    "text": "So a prosodic phrase may cross two sentences or something."
+  },
+  {
+    "start": 1368.0,
+    "end": 1369.0,
+    "speaker": "SPEAKER_01",
+    "text": "I don't know if that's true or not."
+  },
+  {
+    "start": 1369.0,
+    "end": 1371.0,
+    "speaker": "SPEAKER_01",
+    "text": "Well it's definitely true with the segment."
+  },
+  {
+    "start": 1371.0,
+    "end": 1374.0,
+    "speaker": "SPEAKER_05",
+    "text": "That's exactly what I meant by the utterances versus the sentence."
+  },
+  {
+    "start": 1374.0,
+    "end": 1381.0,
+    "speaker": "SPEAKER_01",
+    "text": "So you want to say this word is part of that sentence and this prosodic phrase."
+  },
+  {
+    "start": 1381.0,
+    "end": 1385.0,
+    "speaker": "SPEAKER_01",
+    "text": "But the phrase is not part of the sentence and neither is the sentence part of the phrase."
+  },
+  {
+    "start": 1385.0,
+    "end": 1388.0,
+    "speaker": "SPEAKER_03",
+    "text": "I'm pretty sure that you can do that but I'm forgetting the exact level of nesting."
+  },
+  {
+    "start": 1388.0,
+    "end": 1391.0,
+    "speaker": "SPEAKER_01",
+    "text": "Two different pointers from the word up one level up."
+  },
+  {
+    "start": 1391.0,
+    "end": 1396.0,
+    "speaker": "SPEAKER_03",
+    "text": "So what you would end up having is a tag saying here's a word and it starts here and it ends here."
+  },
+  {
+    "start": 1396.0,
+    "end": 1401.0,
+    "speaker": "SPEAKER_03",
+    "text": "And then lower down you would say here's a prosodic boundary and it has these words in it."
+  },
+  {
+    "start": 1401.0,
+    "end": 1404.0,
+    "speaker": "SPEAKER_03",
+    "text": "And lower down you'd have here's a sentence and it has these words in it."
+  },
+  {
+    "start": 1404.0,
+    "end": 1409.0,
+    "speaker": "SPEAKER_05",
+    "text": "So you would be able to go in and say give me all the words in the prosodic phrase and give me all the words in it."
+  },
+  {
+    "start": 1409.0,
+    "end": 1412.0,
+    "speaker": "SPEAKER_03",
+    "text": "So I think that's that word. Let me look at it again."
+  },
+  {
+    "start": 1412.0,
+    "end": 1424.0,
+    "speaker": "SPEAKER_01",
+    "text": "The other issue that you had was how do you actually efficiently extract find and extract information in a structural office type."
+  },
+  {
+    "start": 1424.0,
+    "end": 1427.0,
+    "speaker": "SPEAKER_01",
+    "text": "So you gave some examples like."
+  },
+  {
+    "start": 1427.0,
+    "end": 1436.0,
+    "speaker": "SPEAKER_05",
+    "text": "Well and I mean you guys might I don't know if this is premature because I suppose once you get the representation you can do this."
+  },
+  {
+    "start": 1436.0,
+    "end": 1439.0,
+    "speaker": "SPEAKER_05",
+    "text": "But the kinds of things I was worried about is."
+  },
+  {
+    "start": 1439.0,
+    "end": 1441.0,
+    "speaker": "SPEAKER_05",
+    "text": "No that's not clear. I mean well."
+  },
+  {
+    "start": 1441.0,
+    "end": 1442.0,
+    "speaker": "SPEAKER_05",
+    "text": "Well."
+  },
+  {
+    "start": 1442.0,
+    "end": 1445.0,
+    "speaker": "SPEAKER_01",
+    "text": "I mean I can't do it."
+  },
+  {
+    "start": 1445.0,
+    "end": 1447.0,
+    "speaker": "SPEAKER_01",
+    "text": "You know."
+  },
+  {
+    "start": 1447.0,
+    "end": 1449.0,
+    "speaker": "SPEAKER_01",
+    "text": "Well you're going to do this."
+  },
+  {
+    "start": 1449.0,
+    "end": 1451.0,
+    "speaker": "SPEAKER_01",
+    "text": "You're going to want to do this very quickly."
+  },
+  {
+    "start": 1451.0,
+    "end": 1454.0,
+    "speaker": "SPEAKER_01",
+    "text": "Or else you'll spend all your time sort of searching through very."
+  },
+  {
+    "start": 1454.0,
+    "end": 1455.0,
+    "speaker": "SPEAKER_01",
+    "text": "Right."
+  },
+  {
+    "start": 1455.0,
+    "end": 1457.0,
+    "speaker": "SPEAKER_05",
+    "text": "You need to sort of a paradigm for how to do it."
+  },
+  {
+    "start": 1457.0,
+    "end": 1460.0,
+    "speaker": "UNKNOWN",
+    "text": "But an example would be."
+  },
+  {
+    "start": 1460.0,
+    "end": 1463.0,
+    "speaker": "SPEAKER_05",
+    "text": "Find all the cases in which."
+  },
+  {
+    "start": 1463.0,
+    "end": 1465.0,
+    "speaker": "UNKNOWN",
+    "text": "Adam."
+  },
+  {
+    "start": 1465.0,
+    "end": 1467.0,
+    "speaker": "SPEAKER_05",
+    "text": "Started to talk."
+  },
+  {
+    "start": 1467.0,
+    "end": 1469.0,
+    "speaker": "SPEAKER_05",
+    "text": "Andres."
+  },
+  {
+    "start": 1469.0,
+    "end": 1471.0,
+    "speaker": "SPEAKER_05",
+    "text": "Was talking and his pitch was rising."
+  },
+  {
+    "start": 1471.0,
+    "end": 1473.0,
+    "speaker": "UNKNOWN",
+    "text": "That kind of."
+  },
+  {
+    "start": 1473.0,
+    "end": 1475.0,
+    "speaker": "SPEAKER_03",
+    "text": "Right. I mean that's going to be."
+  },
+  {
+    "start": 1475.0,
+    "end": 1477.0,
+    "speaker": "SPEAKER_03",
+    "text": "Is the rising pitch a."
+  },
+  {
+    "start": 1477.0,
+    "end": 1478.0,
+    "speaker": "SPEAKER_03",
+    "text": "Feature."
+  },
+  {
+    "start": 1478.0,
+    "end": 1480.0,
+    "speaker": "SPEAKER_05",
+    "text": "Or is it going to be in the same file."
+  },
+  {
+    "start": 1480.0,
+    "end": 1482.0,
+    "speaker": "SPEAKER_05",
+    "text": "Well the rising pitch will never be."
+  },
+  {
+    "start": 1482.0,
+    "end": 1483.0,
+    "speaker": "SPEAKER_05",
+    "text": "Hand annotated."
+  },
+  {
+    "start": 1483.0,
+    "end": 1486.0,
+    "speaker": "SPEAKER_05",
+    "text": "So that all the prosodic features are going to be automatically."
+  },
+  {
+    "start": 1486.0,
+    "end": 1490.0,
+    "speaker": "SPEAKER_03",
+    "text": "That's going to be hard regardless right because you're going to have to write a program."
+  },
+  {
+    "start": 1490.0,
+    "end": 1493.0,
+    "speaker": "SPEAKER_03",
+    "text": "That goes through your feature file and looks for rising pictures."
+  },
+  {
+    "start": 1493.0,
+    "end": 1500.0,
+    "speaker": "SPEAKER_05",
+    "text": "So what we're going to do is we would say what are we going to assign rising pitch to are we going to sign it to words are going to just assign it to sort of."
+  },
+  {
+    "start": 1500.0,
+    "end": 1505.0,
+    "speaker": "SPEAKER_05",
+    "text": "When it's rising we have a begin and rise representation but suppose we dump out this file we say."
+  },
+  {
+    "start": 1505.0,
+    "end": 1510.0,
+    "speaker": "SPEAKER_05",
+    "text": "For every word we just classify it as you know rise or fall or neither."
+  },
+  {
+    "start": 1510.0,
+    "end": 1513.0,
+    "speaker": "SPEAKER_03",
+    "text": "Okay well in that case you would add that to this."
+  },
+  {
+    "start": 1513.0,
+    "end": 1523.0,
+    "speaker": "SPEAKER_05",
+    "text": "We would basically be sort of taking the format and enriching it with things that we want to query in relation to the words that are already in the file."
+  },
+  {
+    "start": 1523.0,
+    "end": 1524.0,
+    "speaker": "SPEAKER_05",
+    "text": "And then querying it."
+  },
+  {
+    "start": 1524.0,
+    "end": 1528.0,
+    "speaker": "SPEAKER_01",
+    "text": "You want sort of a graph that works at the structural."
+  },
+  {
+    "start": 1528.0,
+    "end": 1529.0,
+    "speaker": "SPEAKER_01",
+    "text": "You have that."
+  },
+  {
+    "start": 1529.0,
+    "end": 1540.0,
+    "speaker": "SPEAKER_03",
+    "text": "There's a standard again in XML specifically for searching XML documents structured XML documents where you can specify both the content and the structural position."
+  },
+  {
+    "start": 1540.0,
+    "end": 1545.0,
+    "speaker": "UNKNOWN",
+    "text": "Yeah but it's not clear that that's relative to the structure of the XML document."
+  },
+  {
+    "start": 1545.0,
+    "end": 1546.0,
+    "speaker": "SPEAKER_01",
+    "text": "You use it as a tool."
+  },
+  {
+    "start": 1546.0,
+    "end": 1547.0,
+    "speaker": "SPEAKER_01",
+    "text": "What you represent."
+  },
+  {
+    "start": 1547.0,
+    "end": 1549.0,
+    "speaker": "SPEAKER_03",
+    "text": "You use it as a tool not an end user."
+  },
+  {
+    "start": 1549.0,
+    "end": 1550.0,
+    "speaker": "SPEAKER_03",
+    "text": "It's not an end user thing."
+  },
+  {
+    "start": 1550.0,
+    "end": 1554.0,
+    "speaker": "SPEAKER_03",
+    "text": "It's you would use that to build your tool to do that sort of search."
+  },
+  {
+    "start": 1554.0,
+    "end": 1559.0,
+    "speaker": "SPEAKER_01",
+    "text": "Because here you're specifying a lattice so the underlying that's the underlying data structure."
+  },
+  {
+    "start": 1559.0,
+    "end": 1560.0,
+    "speaker": "SPEAKER_01",
+    "text": "But as long as the."
+  },
+  {
+    "start": 1560.0,
+    "end": 1562.0,
+    "speaker": "SPEAKER_01",
+    "text": "Search in that graph."
+  },
+  {
+    "start": 1562.0,
+    "end": 1564.0,
+    "speaker": "SPEAKER_01",
+    "text": "That's different from searching."
+  },
+  {
+    "start": 1564.0,
+    "end": 1566.0,
+    "speaker": "SPEAKER_01",
+    "text": "Seems like as long as the features."
+  },
+  {
+    "start": 1566.0,
+    "end": 1570.0,
+    "speaker": "SPEAKER_03",
+    "text": "Well no the whole point is that the text and the lattice are isomorphic."
+  },
+  {
+    "start": 1570.0,
+    "end": 1574.0,
+    "speaker": "SPEAKER_03",
+    "text": "They represent each other completely."
+  },
+  {
+    "start": 1574.0,
+    "end": 1577.0,
+    "speaker": "SPEAKER_03",
+    "text": "So that."
+  },
+  {
+    "start": 1577.0,
+    "end": 1587.0,
+    "speaker": "SPEAKER_05",
+    "text": "That's true if the features from your acoustics or whatever that are not explicitly in this are at the level of these types that if you can."
+  },
+  {
+    "start": 1587.0,
+    "end": 1594.0,
+    "speaker": "SPEAKER_03",
+    "text": "Yeah but that's going to be the trouble no matter what right no matter what format you choose you're going to have the truck you're going to have the difficulty of relating."
+  },
+  {
+    "start": 1594.0,
+    "end": 1595.0,
+    "speaker": "SPEAKER_03",
+    "text": "That's right."
+  },
+  {
+    "start": 1595.0,
+    "end": 1597.0,
+    "speaker": "SPEAKER_03",
+    "text": "That's true that's frame level features."
+  },
+  {
+    "start": 1597.0,
+    "end": 1602.0,
+    "speaker": "SPEAKER_05",
+    "text": "Figure out what's the best format for this representation and it's still going to be."
+  },
+  {
+    "start": 1602.0,
+    "end": 1605.0,
+    "speaker": "SPEAKER_05",
+    "text": "It's still going to be not direct right."
+  },
+  {
+    "start": 1605.0,
+    "end": 1609.0,
+    "speaker": "SPEAKER_05",
+    "text": "Or another example was you know."
+  },
+  {
+    "start": 1609.0,
+    "end": 1612.0,
+    "speaker": "SPEAKER_05",
+    "text": "Where in the language where in the word sequence."
+  },
+  {
+    "start": 1612.0,
+    "end": 1616.0,
+    "speaker": "SPEAKER_05",
+    "text": "Are people interrupting so."
+  },
+  {
+    "start": 1616.0,
+    "end": 1619.0,
+    "speaker": "UNKNOWN",
+    "text": "I guess that one's actually easier."
+  },
+  {
+    "start": 1619.0,
+    "end": 1622.0,
+    "speaker": "SPEAKER_02",
+    "text": "What about what about."
+  },
+  {
+    "start": 1622.0,
+    "end": 1625.0,
+    "speaker": "SPEAKER_02",
+    "text": "The idea of using a relational database."
+  },
+  {
+    "start": 1625.0,
+    "end": 1626.0,
+    "speaker": "SPEAKER_02",
+    "text": "To."
+  },
+  {
+    "start": 1626.0,
+    "end": 1630.0,
+    "speaker": "SPEAKER_02",
+    "text": "Store the information from the XML so you would have."
+  },
+  {
+    "start": 1630.0,
+    "end": 1634.0,
+    "speaker": "SPEAKER_02",
+    "text": "XML basically would."
+  },
+  {
+    "start": 1634.0,
+    "end": 1645.0,
+    "speaker": "SPEAKER_02",
+    "text": "You could use the XML to put the data in and then when you get data out you put it back in XML so use XML is sort of transfer the transfer format it but then you store the data in the database which."
+  },
+  {
+    "start": 1645.0,
+    "end": 1654.0,
+    "speaker": "SPEAKER_03",
+    "text": "Allows you to do all kinds of good search things when things that Atlas is doing is they're trying to define an API which is independent of the back store."
+  },
+  {
+    "start": 1654.0,
+    "end": 1664.0,
+    "speaker": "SPEAKER_03",
+    "text": "So that you could define a single API and the storage could be flat XML files or a database my opinion on that is for the sort of stuff that we're doing."
+  },
+  {
+    "start": 1664.0,
+    "end": 1670.0,
+    "speaker": "SPEAKER_03",
+    "text": "I suspect it's overkill to do a full relational database that."
+  },
+  {
+    "start": 1670.0,
+    "end": 1675.0,
+    "speaker": "SPEAKER_03",
+    "text": "Just a flat file and search tools I bet will be enough."
+  },
+  {
+    "start": 1675.0,
+    "end": 1678.0,
+    "speaker": "SPEAKER_03",
+    "text": "But that's the advantage of Atlas is that we actually take."
+  },
+  {
+    "start": 1678.0,
+    "end": 1688.0,
+    "speaker": "SPEAKER_03",
+    "text": "Decide to go that route completely and we program to their API than if we wanted to add a database later it would be pretty easy."
+  },
+  {
+    "start": 1688.0,
+    "end": 1699.0,
+    "speaker": "SPEAKER_05",
+    "text": "It seems like the kind of thing you do if I don't know if people start adding all kinds of spells and whistles to the data and so that might be good for us to know to use a format where."
+  },
+  {
+    "start": 1699.0,
+    "end": 1702.0,
+    "speaker": "SPEAKER_05",
+    "text": "We know we can easily."
+  },
+  {
+    "start": 1702.0,
+    "end": 1706.0,
+    "speaker": "SPEAKER_05",
+    "text": "Input that to some database of other people are using it."
+  },
+  {
+    "start": 1706.0,
+    "end": 1712.0,
+    "speaker": "SPEAKER_03",
+    "text": "I guess I'm just a little hesitant to try to go whole hog on sort of the."
+  },
+  {
+    "start": 1712.0,
+    "end": 1719.0,
+    "speaker": "SPEAKER_03",
+    "text": "The whole framework that that NIST is talking about with Atlas and the database and all that sort of stuff because it's a big learning curve."
+  },
+  {
+    "start": 1719.0,
+    "end": 1722.0,
+    "speaker": "SPEAKER_03",
+    "text": "Just to get going whereas if we just do a flat file format."
+  },
+  {
+    "start": 1722.0,
+    "end": 1728.0,
+    "speaker": "SPEAKER_03",
+    "text": "Sure it may not be as efficient but everyone can program in Pearl and use it."
+  },
+  {
+    "start": 1728.0,
+    "end": 1730.0,
+    "speaker": "SPEAKER_03",
+    "text": "Right so as opposed to."
+  },
+  {
+    "start": 1730.0,
+    "end": 1732.0,
+    "speaker": "SPEAKER_01",
+    "text": "I'm still."
+  },
+  {
+    "start": 1732.0,
+    "end": 1741.0,
+    "speaker": "SPEAKER_01",
+    "text": "Not convinced that you can do much at all on the text on the flat file that you know the text representation."
+  },
+  {
+    "start": 1741.0,
+    "end": 1745.0,
+    "speaker": "SPEAKER_01",
+    "text": "Because the text representation is going to be."
+  },
+  {
+    "start": 1745.0,
+    "end": 1751.0,
+    "speaker": "SPEAKER_01",
+    "text": "Not reflecting the structure of of your words and annotations."
+  },
+  {
+    "start": 1751.0,
+    "end": 1758.0,
+    "speaker": "SPEAKER_03",
+    "text": "It's just if it's not representing it then how do you recover it of course it's representing it that's the whole point to do is you have to basically."
+  },
+  {
+    "start": 1758.0,
+    "end": 1766.0,
+    "speaker": "SPEAKER_01",
+    "text": "Yeah you can use Pearl to read it in and construct a internal representation that is essentially a lattice."
+  },
+  {
+    "start": 1766.0,
+    "end": 1774.0,
+    "speaker": "SPEAKER_03",
+    "text": "But the yeah okay well that was a different point right so what I was saying is that that's what you'll have to do."
+  },
+  {
+    "start": 1774.0,
+    "end": 1780.0,
+    "speaker": "SPEAKER_03",
+    "text": "Pearl if you want to just do Pearl if you wanted to use the structured XML query language that's a different thing and it's a set of tools."
+  },
+  {
+    "start": 1780.0,
+    "end": 1786.0,
+    "speaker": "SPEAKER_03",
+    "text": "That let you specify given the DDT DTD of the document."
+  },
+  {
+    "start": 1786.0,
+    "end": 1790.0,
+    "speaker": "SPEAKER_03",
+    "text": "What sorts of structural searches you want to do."
+  },
+  {
+    "start": 1790.0,
+    "end": 1793.0,
+    "speaker": "SPEAKER_03",
+    "text": "So you want to say that you know you're looking for."
+  },
+  {
+    "start": 1793.0,
+    "end": 1799.0,
+    "speaker": "SPEAKER_03",
+    "text": "A tag within a tag within a particular tag that has this particular text in it."
+  },
+  {
+    "start": 1799.0,
+    "end": 1802.0,
+    "speaker": "SPEAKER_03",
+    "text": "And refers to a particular value."
+  },
+  {
+    "start": 1803.0,
+    "end": 1816.0,
+    "speaker": "SPEAKER_03",
+    "text": "And so the point isn't that an end user who is looking for a query like you specified wouldn't program it in this language what you would do is someone would build a tool that use that as a library."
+  },
+  {
+    "start": 1816.0,
+    "end": 1822.0,
+    "speaker": "SPEAKER_03",
+    "text": "So that they so that you wouldn't have to construct the internal representations yourself."
+  },
+  {
+    "start": 1822.0,
+    "end": 1836.0,
+    "speaker": "SPEAKER_05",
+    "text": "I think the kinds of questions at least in the next to the end of this year are there may be a lot of different ones but they'll have a similar nature they'll be looking at either a word level prosodic."
+  },
+  {
+    "start": 1836.0,
+    "end": 1850.0,
+    "speaker": "SPEAKER_05",
+    "text": "A value like a continuous value like the slope of something but you know we'll do something where we some kind of data reduction where the prosodic features are sort of either at the word level or at the."
+  },
+  {
+    "start": 1850.0,
+    "end": 1856.0,
+    "speaker": "SPEAKER_05",
+    "text": "Segment level or something like that they're not going to be at the phone level and they're not going to be at the frame level when we get done with."
+  },
+  {
+    "start": 1856.0,
+    "end": 1860.0,
+    "speaker": "SPEAKER_05",
+    "text": "Sort of giving them simpler shapes and things."
+  },
+  {
+    "start": 1860.0,
+    "end": 1864.0,
+    "speaker": "SPEAKER_05",
+    "text": "And so the main thing is just being able."
+  },
+  {
+    "start": 1864.0,
+    "end": 1874.0,
+    "speaker": "SPEAKER_05",
+    "text": "Well I guess the two goals one that Chuck mentioned is starting out with something that we don't have to start over that we don't have to throw away if other people want to extend it for other kinds of questions."
+  },
+  {
+    "start": 1874.0,
+    "end": 1879.0,
+    "speaker": "SPEAKER_05",
+    "text": "And being able to at least get enough information out on."
+  },
+  {
+    "start": 1879.0,
+    "end": 1887.0,
+    "speaker": "SPEAKER_05",
+    "text": "Where we condition the location of features on information that's in the kind of file that you put up there."
+  },
+  {
+    "start": 1887.0,
+    "end": 1889.0,
+    "speaker": "SPEAKER_05",
+    "text": "And that would that would do it."
+  },
+  {
+    "start": 1889.0,
+    "end": 1895.0,
+    "speaker": "SPEAKER_03",
+    "text": "I mean yeah I think that there are quick and dirty solutions and then there are long term big infrastructure solutions."
+  },
+  {
+    "start": 1895.0,
+    "end": 1898.0,
+    "speaker": "SPEAKER_03",
+    "text": "So we want to try to pick something that lets us do a little bit of both."
+  },
+  {
+    "start": 1898.0,
+    "end": 1899.0,
+    "speaker": "SPEAKER_03",
+    "text": "Right."
+  },
+  {
+    "start": 1899.0,
+    "end": 1901.0,
+    "speaker": "SPEAKER_05",
+    "text": "Especially that the representation doesn't have to be thrown away."
+  },
+  {
+    "start": 1901.0,
+    "end": 1902.0,
+    "speaker": "SPEAKER_05",
+    "text": "Right."
+  },
+  {
+    "start": 1902.0,
+    "end": 1903.0,
+    "speaker": "SPEAKER_05",
+    "text": "Even if your tools change."
+  },
+  {
+    "start": 1903.0,
+    "end": 1907.0,
+    "speaker": "SPEAKER_03",
+    "text": "And so it seems to me that I have to look at it again to see whether it can really do what we want."
+  },
+  {
+    "start": 1907.0,
+    "end": 1914.0,
+    "speaker": "SPEAKER_03",
+    "text": "But if we use the Atlas external file representation."
+  },
+  {
+    "start": 1914.0,
+    "end": 1918.0,
+    "speaker": "SPEAKER_03",
+    "text": "It seems like it's rich enough that you could do quick tools just as I said in Pearl."
+  },
+  {
+    "start": 1918.0,
+    "end": 1925.0,
+    "speaker": "SPEAKER_03",
+    "text": "And then later on if we choose to go up the learning curve we can use the whole Atlas infrastructure."
+  },
+  {
+    "start": 1925.0,
+    "end": 1926.0,
+    "speaker": "SPEAKER_03",
+    "text": "And that sounds good to me."
+  },
+  {
+    "start": 1926.0,
+    "end": 1927.0,
+    "speaker": "SPEAKER_03",
+    "text": "Which has all that built in."
+  },
+  {
+    "start": 1927.0,
+    "end": 1931.0,
+    "speaker": "SPEAKER_05",
+    "text": "So if you would look at that and let us know what you think."
+  },
+  {
+    "start": 1931.0,
+    "end": 1935.0,
+    "speaker": "SPEAKER_05",
+    "text": "I mean I think we're sort of guinea pigs because I want to get the prosody work done."
+  },
+  {
+    "start": 1935.0,
+    "end": 1940.0,
+    "speaker": "SPEAKER_05",
+    "text": "But I don't want to waste time you know getting the yeah."
+  },
+  {
+    "start": 1940.0,
+    "end": 1946.0,
+    "speaker": "SPEAKER_03",
+    "text": "Well I wouldn't wait for the formats because anything you pick will be able to translate to another form."
+  },
+  {
+    "start": 1946.0,
+    "end": 1953.0,
+    "speaker": "SPEAKER_01",
+    "text": "Maybe you should actually look at it yourself too to get a sense of what it is you'll be dealing with."
+  },
+  {
+    "start": 1953.0,
+    "end": 1958.0,
+    "speaker": "SPEAKER_01",
+    "text": "Because you know Adam might have one opinion."
+  },
+  {
+    "start": 1958.0,
+    "end": 1960.0,
+    "speaker": "SPEAKER_01",
+    "text": "Yeah definitely."
+  },
+  {
+    "start": 1960.0,
+    "end": 1963.0,
+    "speaker": "SPEAKER_01",
+    "text": "I think the more I look at this the better."
+  },
+  {
+    "start": 1963.0,
+    "end": 1970.0,
+    "speaker": "SPEAKER_05",
+    "text": "Especially if there's you know if someone can help with at least the setup of the right."
+  },
+  {
+    "start": 1970.0,
+    "end": 1974.0,
+    "speaker": "SPEAKER_04",
+    "text": "Oh Jane."
+  },
+  {
+    "start": 1974.0,
+    "end": 1978.0,
+    "speaker": "SPEAKER_05",
+    "text": "The right representation then you know I hope it won't."
+  },
+  {
+    "start": 1978.0,
+    "end": 1985.0,
+    "speaker": "SPEAKER_05",
+    "text": "We don't actually need the whole full blown thing to be ready."
+  },
+  {
+    "start": 1985.0,
+    "end": 1991.0,
+    "speaker": "SPEAKER_05",
+    "text": "So maybe if you guys can look at it and see what."
+  },
+  {
+    "start": 1991.0,
+    "end": 1993.0,
+    "speaker": "SPEAKER_05",
+    "text": "I think we're about done."
+  },
+  {
+    "start": 1993.0,
+    "end": 2002.0,
+    "speaker": "SPEAKER_05",
+    "text": "Yeah wrapping up but yeah sorry it's a short meeting but why don't know is there anything else like that helps me."
+  },
+  {
+    "start": 2002.0,
+    "end": 2006.0,
+    "speaker": "SPEAKER_03",
+    "text": "Well I think the other thing we might want to look at is alternatives to P file."
+  },
+  {
+    "start": 2006.0,
+    "end": 2009.0,
+    "speaker": "SPEAKER_03",
+    "text": "I mean the reason I like P file is I'm already familiar with it."
+  },
+  {
+    "start": 2009.0,
+    "end": 2013.0,
+    "speaker": "SPEAKER_03",
+    "text": "We have expertise here and so if we pick something else there's the learning curve problem."
+  },
+  {
+    "start": 2013.0,
+    "end": 2016.0,
+    "speaker": "SPEAKER_03",
+    "text": "But I mean it is just something we developed at XE."
+  },
+  {
+    "start": 2016.0,
+    "end": 2019.0,
+    "speaker": "SPEAKER_01",
+    "text": "Is there an API?"
+  },
+  {
+    "start": 2019.0,
+    "end": 2023.0,
+    "speaker": "SPEAKER_03",
+    "text": "Yeah there's an API for it and a bunch of libraries."
+  },
+  {
+    "start": 2023.0,
+    "end": 2029.0,
+    "speaker": "SPEAKER_01",
+    "text": "The problem that gets too large and so basically the file system."
+  },
+  {
+    "start": 2029.0,
+    "end": 2031.0,
+    "speaker": "SPEAKER_03",
+    "text": "Well that's going to be a problem no matter what."
+  },
+  {
+    "start": 2031.0,
+    "end": 2033.0,
+    "speaker": "SPEAKER_03",
+    "text": "You have the 2 gigabyte limit on the file system size."
+  },
+  {
+    "start": 2033.0,
+    "end": 2036.0,
+    "speaker": "SPEAKER_03",
+    "text": "And we definitely hit that with broadcast news."
+  },
+  {
+    "start": 2036.0,
+    "end": 2048.0,
+    "speaker": "SPEAKER_01",
+    "text": "Maybe you could extend the API to support like splitting up you know conceptually one file into smaller files on disk so that you can essentially."
+  },
+  {
+    "start": 2048.0,
+    "end": 2052.0,
+    "speaker": "SPEAKER_03",
+    "text": "Most of the tools can handle that so that we didn't do it at the API level."
+  },
+  {
+    "start": 2052.0,
+    "end": 2062.0,
+    "speaker": "SPEAKER_03",
+    "text": "We did it at the tool level that most many of them can you can specify several P files and they'll just be done sequentially."
+  },
+  {
+    "start": 2062.0,
+    "end": 2066.0,
+    "speaker": "SPEAKER_05",
+    "text": "So I guess yeah if you and Don can if you can show them the P file stuff."
+  },
+  {
+    "start": 2066.0,
+    "end": 2067.0,
+    "speaker": "SPEAKER_05",
+    "text": "Sure."
+  },
+  {
+    "start": 2067.0,
+    "end": 2070.0,
+    "speaker": "SPEAKER_05",
+    "text": "So this may if you do man P file or apropos P file you'll see a lot."
+  },
+  {
+    "start": 2070.0,
+    "end": 2074.0,
+    "speaker": "SPEAKER_00",
+    "text": "I think I've looked at it at least briefly I think what we were doing."
+  },
+  {
+    "start": 2074.0,
+    "end": 2080.0,
+    "speaker": "SPEAKER_03",
+    "text": "I have no idea."
+  },
+  {
+    "start": 2080.0,
+    "end": 2082.0,
+    "speaker": "SPEAKER_03",
+    "text": "I didn't I didn't develop it."
+  },
+  {
+    "start": 2082.0,
+    "end": 2084.0,
+    "speaker": "SPEAKER_03",
+    "text": "I think it was Dave Johnson."
+  },
+  {
+    "start": 2084.0,
+    "end": 2088.0,
+    "speaker": "SPEAKER_03",
+    "text": "So it's all part of the quick net library has all the utilities for it."
+  },
+  {
+    "start": 2088.0,
+    "end": 2091.0,
+    "speaker": "SPEAKER_01",
+    "text": "No P files were around way before quick net."
+  },
+  {
+    "start": 2091.0,
+    "end": 2095.0,
+    "speaker": "SPEAKER_01",
+    "text": "Or they were around when with rap."
+  },
+  {
+    "start": 2095.0,
+    "end": 2097.0,
+    "speaker": "SPEAKER_01",
+    "text": "Like the history of it."
+  },
+  {
+    "start": 2097.0,
+    "end": 2101.0,
+    "speaker": "SPEAKER_01",
+    "text": "I worked with P."
+  },
+  {
+    "start": 2101.0,
+    "end": 2105.0,
+    "speaker": "UNKNOWN",
+    "text": "I don't remember what the P is."
+  },
+  {
+    "start": 2105.0,
+    "end": 2107.0,
+    "speaker": "SPEAKER_03",
+    "text": "But there are not there."
+  },
+  {
+    "start": 2107.0,
+    "end": 2112.0,
+    "speaker": "SPEAKER_03",
+    "text": "The quick net library has a bunch of things in it to handle P file so it works pretty well."
+  },
+  {
+    "start": 2112.0,
+    "end": 2117.0,
+    "speaker": "SPEAKER_05",
+    "text": "And that isn't really I guess as important as the main I don't know what you call it."
+  },
+  {
+    "start": 2117.0,
+    "end": 2119.0,
+    "speaker": "SPEAKER_05",
+    "text": "The main board level."
+  },
+  {
+    "start": 2119.0,
+    "end": 2121.0,
+    "speaker": "SPEAKER_02",
+    "text": "It probably stands for Phil."
+  },
+  {
+    "start": 2121.0,
+    "end": 2123.0,
+    "speaker": "UNKNOWN",
+    "text": "Phil Cohn."
+  },
+  {
+    "start": 2123.0,
+    "end": 2126.0,
+    "speaker": "SPEAKER_02",
+    "text": "It's a Phil file."
+  },
+  {
+    "start": 2126.0,
+    "end": 2129.0,
+    "speaker": "UNKNOWN",
+    "text": "That's my guess."
+  },
+  {
+    "start": 2129.0,
+    "end": 2131.0,
+    "speaker": "SPEAKER_05",
+    "text": "Okay well that's really useful."
+  },
+  {
+    "start": 2131.0,
+    "end": 2136.0,
+    "speaker": "SPEAKER_05",
+    "text": "I mean this is exactly the kind of thing that I wanted to set up."
+  },
+  {
+    "start": 2136.0,
+    "end": 2140.0,
+    "speaker": "SPEAKER_03",
+    "text": "Yeah I've been meaning to look at the stuff again anyway."
+  },
+  {
+    "start": 2140.0,
+    "end": 2143.0,
+    "speaker": "SPEAKER_05",
+    "text": "I guess it's also sort of a political decision."
+  },
+  {
+    "start": 2143.0,
+    "end": 2151.0,
+    "speaker": "SPEAKER_05",
+    "text": "If you feel like that's a community that would be good to tie into anyway then it's something worth doing."
+  },
+  {
+    "start": 2151.0,
+    "end": 2155.0,
+    "speaker": "SPEAKER_03",
+    "text": "And as I said what I did with this stuff I based it on theirs."
+  },
+  {
+    "start": 2155.0,
+    "end": 2158.0,
+    "speaker": "SPEAKER_03",
+    "text": "It's just they hadn't actually come up with an external format yet."
+  },
+  {
+    "start": 2158.0,
+    "end": 2161.0,
+    "speaker": "SPEAKER_03",
+    "text": "So now that they have come up with a format."
+  },
+  {
+    "start": 2161.0,
+    "end": 2164.0,
+    "speaker": "SPEAKER_03",
+    "text": "It doesn't it seems pretty reasonable to use it."
+  },
+  {
+    "start": 2164.0,
+    "end": 2165.0,
+    "speaker": "SPEAKER_03",
+    "text": "But let me look at it again."
+  },
+  {
+    "start": 2165.0,
+    "end": 2166.0,
+    "speaker": "SPEAKER_05",
+    "text": "Okay great."
+  },
+  {
+    "start": 2166.0,
+    "end": 2167.0,
+    "speaker": "SPEAKER_03",
+    "text": "As I said."
+  },
+  {
+    "start": 2167.0,
+    "end": 2172.0,
+    "speaker": "SPEAKER_03",
+    "text": "There's one level there's one more level of indirection and I'm just blanking on exactly how it works."
+  },
+  {
+    "start": 2172.0,
+    "end": 2175.0,
+    "speaker": "UNKNOWN",
+    "text": "I gotta look at it again."
+  },
+  {
+    "start": 2175.0,
+    "end": 2182.0,
+    "speaker": "SPEAKER_05",
+    "text": "I mean we can start with I guess this input from Dave's which you had printed out the channelized input."
+  },
+  {
+    "start": 2182.0,
+    "end": 2187.0,
+    "speaker": "SPEAKER_05",
+    "text": "Because he has all of the channels you know with the channel and the tag and stuff like that."
+  },
+  {
+    "start": 2187.0,
+    "end": 2189.0,
+    "speaker": "SPEAKER_05",
+    "text": "So that would be directly."
+  },
+  {
+    "start": 2189.0,
+    "end": 2190.0,
+    "speaker": "SPEAKER_05",
+    "text": "Yep."
+  },
+  {
+    "start": 2190.0,
+    "end": 2191.0,
+    "speaker": "SPEAKER_05",
+    "text": "Easy to map."
+  },
+  {
+    "start": 2191.0,
+    "end": 2199.0,
+    "speaker": "SPEAKER_05",
+    "text": "Yeah and so then it would just be a matter of getting making sure to handle the annotations that are you know not at the word level and."
+  },
+  {
+    "start": 2199.0,
+    "end": 2201.0,
+    "speaker": "SPEAKER_00",
+    "text": "Where are those annotations coming from?"
+  },
+  {
+    "start": 2201.0,
+    "end": 2202.0,
+    "speaker": "SPEAKER_05",
+    "text": "Oh right."
+  },
+  {
+    "start": 2202.0,
+    "end": 2203.0,
+    "speaker": "SPEAKER_05",
+    "text": "Jane would."
+  },
+  {
+    "start": 2203.0,
+    "end": 2204.0,
+    "speaker": "UNKNOWN",
+    "text": "Would."
+  },
+  {
+    "start": 2204.0,
+    "end": 2209.0,
+    "speaker": "UNKNOWN",
+    "text": "Are you talking about the overlap on the patient?"
+  },
+  {
+    "start": 2209.0,
+    "end": 2213.0,
+    "speaker": "SPEAKER_05",
+    "text": "Yeah any kind of annotation that like isn't already there."
+  },
+  {
+    "start": 2213.0,
+    "end": 2215.0,
+    "speaker": "SPEAKER_05",
+    "text": "You know anything you can envision."
+  },
+  {
+    "start": 2215.0,
+    "end": 2220.0,
+    "speaker": "SPEAKER_04",
+    "text": "So what I was imagining was so Dave says we can have unlimited numbers of green ribbons."
+  },
+  {
+    "start": 2220.0,
+    "end": 2224.0,
+    "speaker": "SPEAKER_04",
+    "text": "And so put a green ribbon on for an overlap code."
+  },
+  {
+    "start": 2224.0,
+    "end": 2231.0,
+    "speaker": "SPEAKER_04",
+    "text": "And since we we I think it's important to remain flexible regarding the time bins for now."
+  },
+  {
+    "start": 2231.0,
+    "end": 2240.0,
+    "speaker": "SPEAKER_04",
+    "text": "And so it's nice to have however you know you want to have it time time located in the discourse."
+  },
+  {
+    "start": 2240.0,
+    "end": 2249.0,
+    "speaker": "SPEAKER_04",
+    "text": "So if we if we tie the overlap code to the first word in the overlap then you'll have a time marking."
+  },
+  {
+    "start": 2249.0,
+    "end": 2251.0,
+    "speaker": "SPEAKER_04",
+    "text": "It'll be independent of the time bins."
+  },
+  {
+    "start": 2251.0,
+    "end": 2257.0,
+    "speaker": "SPEAKER_04",
+    "text": "However these evolve shrink or whatever increase or also you could have different time bins for different purposes."
+  },
+  {
+    "start": 2257.0,
+    "end": 2262.0,
+    "speaker": "SPEAKER_04",
+    "text": "And having it tied to the first word in an overlap segment is unique."
+  },
+  {
+    "start": 2262.0,
+    "end": 2264.0,
+    "speaker": "SPEAKER_04",
+    "text": "You know anchored."
+  },
+  {
+    "start": 2264.0,
+    "end": 2265.0,
+    "speaker": "SPEAKER_04",
+    "text": "Clear."
+  },
+  {
+    "start": 2265.0,
+    "end": 2267.0,
+    "speaker": "SPEAKER_04",
+    "text": "And it would just end up on a separate ribbon."
+  },
+  {
+    "start": 2267.0,
+    "end": 2272.0,
+    "speaker": "UNKNOWN",
+    "text": "So the overlap code is going to be easy with respect to that."
+  },
+  {
+    "start": 2272.0,
+    "end": 2273.0,
+    "speaker": "SPEAKER_04",
+    "text": "You look puzzled."
+  },
+  {
+    "start": 2273.0,
+    "end": 2277.0,
+    "speaker": "SPEAKER_02",
+    "text": "I just I don't quite understand what these things are."
+  },
+  {
+    "start": 2277.0,
+    "end": 2278.0,
+    "speaker": "SPEAKER_04",
+    "text": "What the codes themselves."
+  },
+  {
+    "start": 2278.0,
+    "end": 2283.0,
+    "speaker": "SPEAKER_03",
+    "text": "Overlap codes I'm not sure what that well mean is that it probably doesn't matter."
+  },
+  {
+    "start": 2283.0,
+    "end": 2284.0,
+    "speaker": "SPEAKER_04",
+    "text": "It doesn't mean it."
+  },
+  {
+    "start": 2284.0,
+    "end": 2286.0,
+    "speaker": "SPEAKER_04",
+    "text": "I mean just not for the topic of this meeting."
+  },
+  {
+    "start": 2286.0,
+    "end": 2288.0,
+    "speaker": "SPEAKER_04",
+    "text": "No but the idea is just to have a separate green ribbon."
+  },
+  {
+    "start": 2288.0,
+    "end": 2291.0,
+    "speaker": "SPEAKER_04",
+    "text": "You know and let's say this is time bin."
+  },
+  {
+    "start": 2291.0,
+    "end": 2292.0,
+    "speaker": "SPEAKER_04",
+    "text": "There's a word here."
+  },
+  {
+    "start": 2292.0,
+    "end": 2298.0,
+    "speaker": "SPEAKER_04",
+    "text": "It's the first word of an overlapping segment of any length overlapping with any other word."
+  },
+  {
+    "start": 2298.0,
+    "end": 2300.0,
+    "speaker": "SPEAKER_04",
+    "text": "It's segment of any length."
+  },
+  {
+    "start": 2300.0,
+    "end": 2307.0,
+    "speaker": "SPEAKER_04",
+    "text": "And then you can indicate that this here was perhaps a back channel where you can say that it was usurping of the turn."
+  },
+  {
+    "start": 2307.0,
+    "end": 2309.0,
+    "speaker": "SPEAKER_04",
+    "text": "Or you could you know any number of categories."
+  },
+  {
+    "start": 2309.0,
+    "end": 2316.0,
+    "speaker": "SPEAKER_04",
+    "text": "But the fact is you have a time tag in a way that's independent of the particular time bin that the word ends up in."
+  },
+  {
+    "start": 2316.0,
+    "end": 2320.0,
+    "speaker": "SPEAKER_04",
+    "text": "If it's a large unit or a small unit or we change the boundaries of the units."
+  },
+  {
+    "start": 2320.0,
+    "end": 2321.0,
+    "speaker": "SPEAKER_04",
+    "text": "Right."
+  },
+  {
+    "start": 2321.0,
+    "end": 2324.0,
+    "speaker": "SPEAKER_04",
+    "text": "That's still unique and fits with the format."
+  },
+  {
+    "start": 2324.0,
+    "end": 2325.0,
+    "speaker": "SPEAKER_04",
+    "text": "Flexible."
+  },
+  {
+    "start": 2325.0,
+    "end": 2326.0,
+    "speaker": "UNKNOWN",
+    "text": "All that."
+  },
+  {
+    "start": 2326.0,
+    "end": 2330.0,
+    "speaker": "UNKNOWN",
+    "text": "It would be nice."
+  },
+  {
+    "start": 2330.0,
+    "end": 2336.0,
+    "speaker": "SPEAKER_01",
+    "text": "This is sort of regarding it's related but not correctly to me to the topic of discussion."
+  },
+  {
+    "start": 2336.0,
+    "end": 2350.0,
+    "speaker": "SPEAKER_01",
+    "text": "But when it comes to annotations you often find yourself in the situation where you have different annotations of the same say word sequence."
+  },
+  {
+    "start": 2350.0,
+    "end": 2351.0,
+    "speaker": "SPEAKER_01",
+    "text": "Okay."
+  },
+  {
+    "start": 2351.0,
+    "end": 2357.0,
+    "speaker": "SPEAKER_01",
+    "text": "And sometimes the word sequences even differ slightly because they were edited at one place but not the other."
+  },
+  {
+    "start": 2357.0,
+    "end": 2363.0,
+    "speaker": "SPEAKER_01",
+    "text": "So once this data gets out there some people might start annotating this for."
+  },
+  {
+    "start": 2363.0,
+    "end": 2369.0,
+    "speaker": "SPEAKER_01",
+    "text": "I don't know dialogue acts or."
+  },
+  {
+    "start": 2369.0,
+    "end": 2375.0,
+    "speaker": "SPEAKER_01",
+    "text": "You know topics or what the heck you know there's a zillion things that people might annotate this for."
+  },
+  {
+    "start": 2375.0,
+    "end": 2386.0,
+    "speaker": "SPEAKER_01",
+    "text": "And the only thing that is really sort of common among all the various the various versions of this data is the word sequence or approximate time."
+  },
+  {
+    "start": 2386.0,
+    "end": 2393.0,
+    "speaker": "SPEAKER_01",
+    "text": "Or the times but see if you annotate dialogue acts you don't necessarily want to or topics you don't really want to be dealing with time marks."
+  },
+  {
+    "start": 2393.0,
+    "end": 2397.0,
+    "speaker": "SPEAKER_01",
+    "text": "It's much more efficient for them to just see the word sequence right."
+  },
+  {
+    "start": 2397.0,
+    "end": 2406.0,
+    "speaker": "SPEAKER_01",
+    "text": "I mean most people aren't as sophisticated as we are here with you know time alignments and stuff so."
+  },
+  {
+    "start": 2406.0,
+    "end": 2408.0,
+    "speaker": "SPEAKER_01",
+    "text": "So the point is."
+  },
+  {
+    "start": 2408.0,
+    "end": 2411.0,
+    "speaker": "SPEAKER_01",
+    "text": "You mentioned some names on the point."
+  },
+  {
+    "start": 2411.0,
+    "end": 2423.0,
+    "speaker": "SPEAKER_01",
+    "text": "So my point is that you're going to end up with word sequences that are differently annotated and you want some tool."
+  },
+  {
+    "start": 2423.0,
+    "end": 2431.0,
+    "speaker": "SPEAKER_01",
+    "text": "That is able to sort of merge these different annotations back into a single version."
+  },
+  {
+    "start": 2431.0,
+    "end": 2432.0,
+    "speaker": "SPEAKER_01",
+    "text": "Okay."
+  },
+  {
+    "start": 2432.0,
+    "end": 2440.0,
+    "speaker": "SPEAKER_01",
+    "text": "And we had this problem very massively at SRI when we worked a while back on."
+  },
+  {
+    "start": 2440.0,
+    "end": 2445.0,
+    "speaker": "SPEAKER_01",
+    "text": "Well on dialogue acts as well as you know what was it."
+  },
+  {
+    "start": 2445.0,
+    "end": 2451.0,
+    "speaker": "SPEAKER_01",
+    "text": "All the switch for other times automatic punctuation and stuff like that."
+  },
+  {
+    "start": 2451.0,
+    "end": 2456.0,
+    "speaker": "SPEAKER_01",
+    "text": "Because we had one set of annotations that were based on."
+  },
+  {
+    "start": 2456.0,
+    "end": 2464.0,
+    "speaker": "SPEAKER_01",
+    "text": "One version of the transcripts with a particular segmentation and then we had another version that was based on."
+  },
+  {
+    "start": 2464.0,
+    "end": 2471.0,
+    "speaker": "SPEAKER_01",
+    "text": "Different slightly edited version of the transcripts with a different segmentation so we had these two different."
+  },
+  {
+    "start": 2471.0,
+    "end": 2478.0,
+    "speaker": "SPEAKER_01",
+    "text": "Versions which were you know you could tell they were from the same source but they weren't identical so it was extremely hard."
+  },
+  {
+    "start": 2478.0,
+    "end": 2483.0,
+    "speaker": "SPEAKER_01",
+    "text": "To reliably merge these two back together to correlate the information from the different."
+  },
+  {
+    "start": 2483.0,
+    "end": 2486.0,
+    "speaker": "SPEAKER_03",
+    "text": "I don't see any way that file formats are going to help us with that."
+  },
+  {
+    "start": 2486.0,
+    "end": 2488.0,
+    "speaker": "SPEAKER_03",
+    "text": "It's all a question of semantic."
+  },
+  {
+    "start": 2488.0,
+    "end": 2491.0,
+    "speaker": "SPEAKER_01",
+    "text": "But once you have a file format I can imagine writing."
+  },
+  {
+    "start": 2491.0,
+    "end": 2497.0,
+    "speaker": "SPEAKER_01",
+    "text": "Not personally but someone writing a tool that is essentially an alignment tool."
+  },
+  {
+    "start": 2497.0,
+    "end": 2505.0,
+    "speaker": "SPEAKER_01",
+    "text": "That mediates between various versions and sort of like you know you have this thing in Unix where you have."
+  },
+  {
+    "start": 2505.0,
+    "end": 2507.0,
+    "speaker": "SPEAKER_01",
+    "text": "WDIF or a different."
+  },
+  {
+    "start": 2507.0,
+    "end": 2508.0,
+    "speaker": "SPEAKER_01",
+    "text": "There's the."
+  },
+  {
+    "start": 2508.0,
+    "end": 2515.0,
+    "speaker": "SPEAKER_01",
+    "text": "DIF that actually tries to reconcile different two diffs based on the same original."
+  },
+  {
+    "start": 2515.0,
+    "end": 2517.0,
+    "speaker": "SPEAKER_01",
+    "text": "Something like that."
+  },
+  {
+    "start": 2517.0,
+    "end": 2522.0,
+    "speaker": "SPEAKER_01",
+    "text": "But operating on these lattices that are really what's behind this."
+  },
+  {
+    "start": 2522.0,
+    "end": 2528.0,
+    "speaker": "SPEAKER_03",
+    "text": "There's actually a diff library you can use to do things like that."
+  },
+  {
+    "start": 2529.0,
+    "end": 2535.0,
+    "speaker": "SPEAKER_01",
+    "text": "So somewhere in the API you would like to have like a merge or some function that merges to."
+  },
+  {
+    "start": 2535.0,
+    "end": 2544.0,
+    "speaker": "SPEAKER_03",
+    "text": "Yeah I think it's going to be very hard any sort of structured anything when you try to merge is really really hard because the hard part isn't the file format."
+  },
+  {
+    "start": 2544.0,
+    "end": 2547.0,
+    "speaker": "SPEAKER_03",
+    "text": "The hard part is specifying what you mean by merge."
+  },
+  {
+    "start": 2547.0,
+    "end": 2556.0,
+    "speaker": "SPEAKER_05",
+    "text": "But the one thing that would work here actually for that is more reliable than the utterances is the speaker on's and off's."
+  },
+  {
+    "start": 2556.0,
+    "end": 2558.0,
+    "speaker": "SPEAKER_05",
+    "text": "So if you have a good."
+  },
+  {
+    "start": 2558.0,
+    "end": 2561.0,
+    "speaker": "SPEAKER_03",
+    "text": "But this is exactly what I mean is that that the problem."
+  },
+  {
+    "start": 2561.0,
+    "end": 2563.0,
+    "speaker": "SPEAKER_03",
+    "text": "You just know what to tie it to."
+  },
+  {
+    "start": 2563.0,
+    "end": 2568.0,
+    "speaker": "SPEAKER_03",
+    "text": "Yeah exactly the problem is saying what are the semantics what do you mean by merge."
+  },
+  {
+    "start": 2568.0,
+    "end": 2582.0,
+    "speaker": "SPEAKER_01",
+    "text": "So just to let you know what we we clued it by doing by doing both were based on words so but we had two versions of the same words interest sprinkled with with different tags."
+  },
+  {
+    "start": 2582.0,
+    "end": 2583.0,
+    "speaker": "SPEAKER_01",
+    "text": "And then you did."
+  },
+  {
+    "start": 2583.0,
+    "end": 2584.0,
+    "speaker": "SPEAKER_01",
+    "text": "And we did."
+  },
+  {
+    "start": 2584.0,
+    "end": 2585.0,
+    "speaker": "SPEAKER_01",
+    "text": "Yeah that's just what I thought."
+  },
+  {
+    "start": 2585.0,
+    "end": 2587.0,
+    "speaker": "SPEAKER_01",
+    "text": "And that's just how I would have done it."
+  },
+  {
+    "start": 2587.0,
+    "end": 2592.0,
+    "speaker": "SPEAKER_01",
+    "text": "But you know it had lots of errors and things would end up in the wrong order and so forth."
+  },
+  {
+    "start": 2592.0,
+    "end": 2596.0,
+    "speaker": "SPEAKER_01",
+    "text": "So yeah if you had a more."
+  },
+  {
+    "start": 2596.0,
+    "end": 2603.0,
+    "speaker": "SPEAKER_01",
+    "text": "It was a clue because it was basically reducing everything to to textual to textual alignment."
+  },
+  {
+    "start": 2603.0,
+    "end": 2613.0,
+    "speaker": "SPEAKER_05",
+    "text": "So isn't that something where whoever if if the people who are making changes say in the transcripts because this all happened when the transcripts were different."
+  },
+  {
+    "start": 2614.0,
+    "end": 2624.0,
+    "speaker": "SPEAKER_05",
+    "text": "If they tie it to something like if they tied it to the acoustic segment if they you know what I mean that if they tied it to an acoustic segment and we had the time marks that would help."
+  },
+  {
+    "start": 2624.0,
+    "end": 2632.0,
+    "speaker": "SPEAKER_05",
+    "text": "But the problem is exactly as Adam said that you get you know you don't have that information or it's lost in the merge somehow."
+  },
+  {
+    "start": 2632.0,
+    "end": 2640.0,
+    "speaker": "SPEAKER_04",
+    "text": "It seems to me that we will have an official version of the corpus which will be only one one version in terms of the words."
+  },
+  {
+    "start": 2640.0,
+    "end": 2642.0,
+    "speaker": "SPEAKER_04",
+    "text": "We still have a version."
+  },
+  {
+    "start": 2642.0,
+    "end": 2643.0,
+    "speaker": "SPEAKER_04",
+    "text": "Maybe coding."
+  },
+  {
+    "start": 2643.0,
+    "end": 2645.0,
+    "speaker": "SPEAKER_04",
+    "text": "We're done independently of the."
+  },
+  {
+    "start": 2645.0,
+    "end": 2651.0,
+    "speaker": "SPEAKER_01",
+    "text": "And you're going to get that because if the data gets out people will do all kinds of things to it."
+  },
+  {
+    "start": 2651.0,
+    "end": 2661.0,
+    "speaker": "SPEAKER_01",
+    "text": "And you know several years from now you might want to look into the prosody of."
+  },
+  {
+    "start": 2661.0,
+    "end": 2668.0,
+    "speaker": "SPEAKER_01",
+    "text": "Referring expressions and someone at the University of who knows where has annotated the referring expressions."
+  },
+  {
+    "start": 2668.0,
+    "end": 2672.0,
+    "speaker": "SPEAKER_01",
+    "text": "So you want to get that annotation and bring it back in line with your data."
+  },
+  {
+    "start": 2672.0,
+    "end": 2674.0,
+    "speaker": "SPEAKER_03",
+    "text": "But unfortunately they've also."
+  },
+  {
+    "start": 2674.0,
+    "end": 2675.0,
+    "speaker": "SPEAKER_03",
+    "text": "But they've also."
+  },
+  {
+    "start": 2675.0,
+    "end": 2685.0,
+    "speaker": "SPEAKER_05",
+    "text": "And so that's exactly what we should somehow when you distribute the data say that you know that have some way of knowing how to merge it back in and asking people."
+  },
+  {
+    "start": 2685.0,
+    "end": 2687.0,
+    "speaker": "SPEAKER_02",
+    "text": "What's what's wrong with doing times."
+  },
+  {
+    "start": 2687.0,
+    "end": 2688.0,
+    "speaker": "SPEAKER_02",
+    "text": "I."
+  },
+  {
+    "start": 2688.0,
+    "end": 2689.0,
+    "speaker": "SPEAKER_05",
+    "text": "Yeah time is the."
+  },
+  {
+    "start": 2689.0,
+    "end": 2690.0,
+    "speaker": "UNKNOWN",
+    "text": "Well."
+  },
+  {
+    "start": 2690.0,
+    "end": 2691.0,
+    "speaker": "UNKNOWN",
+    "text": "Time is passing."
+  },
+  {
+    "start": 2691.0,
+    "end": 2692.0,
+    "speaker": "SPEAKER_05",
+    "text": "Time."
+  },
+  {
+    "start": 2692.0,
+    "end": 2694.0,
+    "speaker": "SPEAKER_01",
+    "text": "Times are."
+  },
+  {
+    "start": 2694.0,
+    "end": 2696.0,
+    "speaker": "SPEAKER_03",
+    "text": "What if they haven't noted."
+  },
+  {
+    "start": 2696.0,
+    "end": 2697.0,
+    "speaker": "SPEAKER_03",
+    "text": "Language modeling."
+  },
+  {
+    "start": 2698.0,
+    "end": 2700.0,
+    "speaker": "SPEAKER_03",
+    "text": "So imagine I think his example is a good one."
+  },
+  {
+    "start": 2700.0,
+    "end": 2706.0,
+    "speaker": "SPEAKER_03",
+    "text": "Imagine that this person who developed the corpus of the referring expressions didn't include time."
+  },
+  {
+    "start": 2706.0,
+    "end": 2707.0,
+    "speaker": "SPEAKER_03",
+    "text": "Yeah."
+  },
+  {
+    "start": 2707.0,
+    "end": 2708.0,
+    "speaker": "SPEAKER_03",
+    "text": "He included references to words."
+  },
+  {
+    "start": 2708.0,
+    "end": 2711.0,
+    "speaker": "SPEAKER_03",
+    "text": "He said that at this word is when when it happened."
+  },
+  {
+    "start": 2711.0,
+    "end": 2712.0,
+    "speaker": "SPEAKER_03",
+    "text": "Or she."
+  },
+  {
+    "start": 2712.0,
+    "end": 2713.0,
+    "speaker": "SPEAKER_05",
+    "text": "But still they."
+  },
+  {
+    "start": 2713.0,
+    "end": 2714.0,
+    "speaker": "SPEAKER_05",
+    "text": "Figure out exactly."
+  },
+  {
+    "start": 2714.0,
+    "end": 2715.0,
+    "speaker": "SPEAKER_05",
+    "text": "Sure."
+  },
+  {
+    "start": 2715.0,
+    "end": 2717.0,
+    "speaker": "SPEAKER_03",
+    "text": "But what if what if they changed the words."
+  },
+  {
+    "start": 2717.0,
+    "end": 2718.0,
+    "speaker": "UNKNOWN",
+    "text": "Well."
+  },
+  {
+    "start": 2718.0,
+    "end": 2720.0,
+    "speaker": "UNKNOWN",
+    "text": "Some angry point you couldn't have changed."
+  },
+  {
+    "start": 2720.0,
+    "end": 2723.0,
+    "speaker": "SPEAKER_02",
+    "text": "But can they change the word without changing the time of the word."
+  },
+  {
+    "start": 2724.0,
+    "end": 2728.0,
+    "speaker": "SPEAKER_03",
+    "text": "The point is that that they may have annotated it off a word transcript."
+  },
+  {
+    "start": 2728.0,
+    "end": 2730.0,
+    "speaker": "SPEAKER_03",
+    "text": "That isn't the same as our word transcript."
+  },
+  {
+    "start": 2730.0,
+    "end": 2731.0,
+    "speaker": "SPEAKER_03",
+    "text": "So how do you merge it back in."
+  },
+  {
+    "start": 2731.0,
+    "end": 2732.0,
+    "speaker": "SPEAKER_03",
+    "text": "I understand what you're saying."
+  },
+  {
+    "start": 2732.0,
+    "end": 2735.0,
+    "speaker": "SPEAKER_03",
+    "text": "And I guess the answer is."
+  },
+  {
+    "start": 2735.0,
+    "end": 2738.0,
+    "speaker": "SPEAKER_03",
+    "text": "It's going to be different every time."
+  },
+  {
+    "start": 2738.0,
+    "end": 2739.0,
+    "speaker": "SPEAKER_03",
+    "text": "It's just going to be."
+  },
+  {
+    "start": 2739.0,
+    "end": 2740.0,
+    "speaker": "SPEAKER_03",
+    "text": "You only know the."
+  },
+  {
+    "start": 2740.0,
+    "end": 2744.0,
+    "speaker": "SPEAKER_03",
+    "text": "It's exactly what I said before which is that what do you mean by merge."
+  },
+  {
+    "start": 2744.0,
+    "end": 2747.0,
+    "speaker": "SPEAKER_03",
+    "text": "So in this case where you have the words and you don't have the times."
+  },
+  {
+    "start": 2747.0,
+    "end": 2749.0,
+    "speaker": "SPEAKER_03",
+    "text": "Well what do you mean by merge."
+  },
+  {
+    "start": 2749.0,
+    "end": 2751.0,
+    "speaker": "SPEAKER_03",
+    "text": "If you tell me what you mean I can write a program to do it."
+  },
+  {
+    "start": 2751.0,
+    "end": 2755.0,
+    "speaker": "SPEAKER_05",
+    "text": "You can merge at the level of the representation that the other person preserved."
+  },
+  {
+    "start": 2755.0,
+    "end": 2756.0,
+    "speaker": "SPEAKER_05",
+    "text": "Right."
+  },
+  {
+    "start": 2756.0,
+    "end": 2760.0,
+    "speaker": "SPEAKER_05",
+    "text": "And that's not all you can do is relative ordering and sometimes even that is wrong."
+  },
+  {
+    "start": 2760.0,
+    "end": 2765.0,
+    "speaker": "SPEAKER_03",
+    "text": "So so in this one you would have to do a best match between the word sequences."
+  },
+  {
+    "start": 2765.0,
+    "end": 2770.0,
+    "speaker": "SPEAKER_03",
+    "text": "Extract the times from the best match of theirs to yours and use that."
+  },
+  {
+    "start": 2770.0,
+    "end": 2772.0,
+    "speaker": "SPEAKER_03",
+    "text": "There are time marks are somewhere in between."
+  },
+  {
+    "start": 2772.0,
+    "end": 2773.0,
+    "speaker": "SPEAKER_05",
+    "text": "Yeah exactly."
+  },
+  {
+    "start": 2773.0,
+    "end": 2775.0,
+    "speaker": "SPEAKER_04",
+    "text": "But it could be that they just."
+  },
+  {
+    "start": 2775.0,
+    "end": 2777.0,
+    "speaker": "SPEAKER_04",
+    "text": "Could be that they chuck they lost certain."
+  },
+  {
+    "start": 2777.0,
+    "end": 2780.0,
+    "speaker": "SPEAKER_03",
+    "text": "Right exactly so it could get very very ugly."
+  },
+  {
+    "start": 2780.0,
+    "end": 2781.0,
+    "speaker": "SPEAKER_05",
+    "text": "Definitely."
+  },
+  {
+    "start": 2781.0,
+    "end": 2786.0,
+    "speaker": "SPEAKER_05",
+    "text": "All right well I guess I didn't want to keep people too long and Adam wanted people."
+  },
+  {
+    "start": 2786.0,
+    "end": 2789.0,
+    "speaker": "SPEAKER_05",
+    "text": "I'll read the digits if anyone else offers to that be great."
+  },
+  {
+    "start": 2789.0,
+    "end": 2792.0,
+    "speaker": "SPEAKER_05",
+    "text": "And it's not I guess more digits the better."
+  },
+  {
+    "start": 2792.0,
+    "end": 2794.0,
+    "speaker": "SPEAKER_05",
+    "text": "Okay this is a lot of really helpful."
+  },
+  {
+    "start": 2794.0,
+    "end": 2797.0,
+    "speaker": "SPEAKER_05",
+    "text": "I mean Adam and Don will sort of meet and I think that's great."
+  },
+  {
+    "start": 2797.0,
+    "end": 2803.0,
+    "speaker": "SPEAKER_03",
+    "text": "Very useful transcript two seven three one two seven five oh eight five oh five one nine"
+  },
+  {
+    "start": 2803.0,
+    "end": 2810.0,
+    "speaker": "SPEAKER_03",
+    "text": "five zero six one oh seven eight zero one two zero two four four three four four two"
+  },
+  {
+    "start": 2810.0,
+    "end": 2818.0,
+    "speaker": "SPEAKER_03",
+    "text": "seven five five six six six oh oh nine eight five seven six five eight eight four nine"
+  },
+  {
+    "start": 2818.0,
+    "end": 2826.0,
+    "speaker": "SPEAKER_03",
+    "text": "oh oh one nine one one five six one four two seven four eight five six zero three four"
+  },
+  {
+    "start": 2826.0,
+    "end": 2830.0,
+    "speaker": "SPEAKER_03",
+    "text": "four five oh five six seven."
+  },
+  {
+    "start": 2830.0,
+    "end": 2837.0,
+    "speaker": "SPEAKER_02",
+    "text": "Transcript one five one one dash one five three zero zero one oh six six seven three"
+  },
+  {
+    "start": 2837.0,
+    "end": 2845.0,
+    "speaker": "SPEAKER_02",
+    "text": "nine three one zero five eight eight one four five three eight five nine four three four"
+  },
+  {
+    "start": 2845.0,
+    "end": 2853.0,
+    "speaker": "SPEAKER_02",
+    "text": "six six oh one three four eight seven eight zero one one two four three eight oh seven"
+  },
+  {
+    "start": 2853.0,
+    "end": 2855.0,
+    "speaker": "UNKNOWN",
+    "text": "two nine."
+  },
+  {
+    "start": 2855.0,
+    "end": 2864.0,
+    "speaker": "SPEAKER_02",
+    "text": "Scratch that nine oh seven two nine zero one one three nine four two two five three eight"
+  },
+  {
+    "start": 2864.0,
+    "end": 2876.0,
+    "speaker": "SPEAKER_02",
+    "text": "seven oh four five seven two two eight one zero nine five one oh nine eight zero."
+  },
+  {
+    "start": 2876.0,
+    "end": 2883.0,
+    "speaker": "SPEAKER_04",
+    "text": "Transcript one four five one one four seven oh nine five two oh oh three oh four seven"
+  },
+  {
+    "start": 2883.0,
+    "end": 2893.0,
+    "speaker": "SPEAKER_04",
+    "text": "zero seven one three six one nine oh two two three oh six oh seven three two four zero"
+  },
+  {
+    "start": 2893.0,
+    "end": 2902.0,
+    "speaker": "SPEAKER_04",
+    "text": "one zero four six two oh one seven five one eight five one two four five five nine five"
+  },
+  {
+    "start": 2902.0,
+    "end": 2911.0,
+    "speaker": "SPEAKER_04",
+    "text": "seven one oh oh four nine zero one zero eight one seven nine zero three three six one three"
+  },
+  {
+    "start": 2911.0,
+    "end": 2921.0,
+    "speaker": "SPEAKER_04",
+    "text": "four four five eight zero five two five one six six zero seven seven four three seven eight."
+  },
+  {
+    "start": 2921.0,
+    "end": 2927.0,
+    "speaker": "SPEAKER_05",
+    "text": "Transcript number three three three one three three five zero one three seven seven eight"
+  },
+  {
+    "start": 2927.0,
+    "end": 2936.0,
+    "speaker": "SPEAKER_05",
+    "text": "one zero two five nine five five three eight four eight nine two five six seven zero five"
+  },
+  {
+    "start": 2936.0,
+    "end": 2945.0,
+    "speaker": "SPEAKER_05",
+    "text": "one nine one oh three three zero eight five eight three one four oh one two three oh three"
+  },
+  {
+    "start": 2945.0,
+    "end": 2956.0,
+    "speaker": "SPEAKER_05",
+    "text": "six four zero six one three zero seven six five eight three seven nine nine three oh zero."
+  },
+  {
+    "start": 2956.0,
+    "end": 2965.0,
+    "speaker": "SPEAKER_01",
+    "text": "Transcripts thirty six eleven thirty six thirty two two five two five nine oh three four two four five"
+  },
+  {
+    "start": 2965.0,
+    "end": 2975.0,
+    "speaker": "SPEAKER_01",
+    "text": "six seven oh eight nine four eight two six oh three zero eight eight zero one two three four six"
+  },
+  {
+    "start": 2975.0,
+    "end": 2983.0,
+    "speaker": "SPEAKER_01",
+    "text": "one seven five seven eight four five three seven nine one nine five seven zero oh oh two five zero"
+  },
+  {
+    "start": 2983.0,
+    "end": 3012.0,
+    "speaker": "SPEAKER_00",
+    "text": "one oh. Transcript 2971-2990 77989902011012452374456709146003940181995828375903"
+  },
+  {
+    "start": 3012.0,
+    "end": 3018.0,
+    "speaker": "SPEAKER_00",
+    "text": "4073-62626-7301."
+  }
+]

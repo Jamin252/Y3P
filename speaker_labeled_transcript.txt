@@ -1,0 +1,160 @@
+[00:00:00.000 -> 00:00:02.000] SPEAKER_00: I'm sorry, but I'm not sure if you're going to make it back to the World Championship.
+[00:00:02.000 -> 00:00:04.000] SPEAKER_02: Yeah, but we'll see.
+[00:00:04.000 -> 00:00:05.000] UNKNOWN: Let's go.
+[00:00:05.000 -> 00:00:06.000] SPEAKER_01: Hey Tamino.
+[00:00:06.000 -> 00:00:07.000] SPEAKER_01: Hey.
+[00:00:07.000 -> 00:00:10.000] SPEAKER_01: I have a favor to ask you.
+[00:00:10.000 -> 00:00:12.000] SPEAKER_01: Can you already think?
+[00:00:12.000 -> 00:00:13.000] UNKNOWN: No.
+[00:00:13.000 -> 00:00:17.000] SPEAKER_01: Is it that far again?
+[00:00:17.000 -> 00:00:18.000] SPEAKER_01: Yes.
+[00:00:18.000 -> 00:00:20.000] SPEAKER_01: My cousin has already...
+[00:00:20.000 -> 00:00:23.000] SPEAKER_01: We're already getting married again and I just need to...
+[00:00:23.000 -> 00:00:29.000] SPEAKER_01: I've already said that I'm going to pick up a few people and I can't wait to see the most important thing.
+[00:00:29.000 -> 00:00:31.000] SPEAKER_01: Can you do that again?
+[00:00:31.000 -> 00:00:33.000] SPEAKER_01: Would you do that for me again?
+[00:00:33.000 -> 00:00:35.000] SPEAKER_00: All the last time.
+[00:00:35.000 -> 00:00:36.000] SPEAKER_01: Really?
+[00:00:36.000 -> 00:00:38.000] SPEAKER_01: Is that okay?
+[00:00:38.000 -> 00:00:40.000] SPEAKER_01: Okay, thank you.
+[00:00:40.000 -> 00:00:42.000] SPEAKER_01: Okay, the start...
+[00:00:42.000 -> 00:00:45.000] SPEAKER_01: Please let us start with the Kräuterweg.
+[00:00:45.000 -> 00:00:48.000] SPEAKER_01: It should be in the north.
+[00:00:48.000 -> 00:00:49.000] SPEAKER_01: Not at all.
+[00:00:49.000 -> 00:00:50.000] SPEAKER_01: So there?
+[00:00:50.000 -> 00:00:51.000] SPEAKER_01: In the north.
+[00:00:51.000 -> 00:00:52.000] SPEAKER_01: In the middle.
+[00:00:52.000 -> 00:00:54.000] UNKNOWN: In the middle of the north, exactly.
+[00:01:00.000 -> 00:01:05.000] UNKNOWN: Jof, would you really do that for me, Tamino?
+[00:01:05.000 -> 00:01:09.000] SPEAKER_00: No, never, but four times or fifteen times.
+[00:01:09.000 -> 00:01:11.000] UNKNOWN: Is that nine times?
+[00:01:11.000 -> 00:01:14.000] SPEAKER_01: Would you do that once a day?
+[00:01:14.000 -> 00:01:15.000] UNKNOWN: No.
+[00:01:15.000 -> 00:01:19.000] SPEAKER_00: Always saying that to make the plus points.
+[00:01:19.000 -> 00:01:22.000] SPEAKER_00: And then always saying, ah, I'm going to do something in between.
+[00:01:29.000 -> 00:01:35.000] SPEAKER_01: That's what I'm saying.
+[00:01:35.000 -> 00:01:37.000] UNKNOWN: Yeah, but in the country sometimes you put names, but not the capital letters.
+[00:01:37.000 -> 00:01:39.000] SPEAKER_02: Maybe you put your front on.
+[00:01:39.000 -> 00:01:40.000] SPEAKER_02: That's right.
+[00:01:40.000 -> 00:01:51.000] SPEAKER_00: definitively putting a front on.
+[00:02:21.000 -> 00:02:25.000] SPEAKER_01: left hand or from the map from the east of the deasterway
+[00:02:25.000 -> 00:02:27.000] SPEAKER_01: come where Herr Scholz lives in the fifth
+[00:02:27.000 -> 00:02:29.000] SPEAKER_00: almost, yes, Herr Deasterway is correct
+[00:02:29.000 -> 00:02:31.000] SPEAKER_00: but I live in Herr Scholz in the seventh
+[00:02:31.000 -> 00:02:33.000] SPEAKER_00: and then we go first to Deasterway
+[00:02:33.000 -> 00:02:35.000] SPEAKER_00: where Herr Scholz lives in the fifth
+[00:02:35.000 -> 00:02:39.000] SPEAKER_01: ok ok, Herr Scholz lives in Deasterway in the fifth
+[00:02:39.000 -> 00:02:41.000] SPEAKER_00: not me
+[00:02:41.000 -> 00:02:43.000] UNKNOWN: no, Herr Scholz now
+[00:02:43.000 -> 00:02:45.000] SPEAKER_00: Herr Scholz lives in Deasterway in the seventh
+[00:02:45.000 -> 00:02:47.000] SPEAKER_01: in the seventh, he must be in the fifth then
+[00:02:47.000 -> 00:02:49.000] UNKNOWN: definitely
+[00:02:51.000 -> 00:02:57.000] UNKNOWN: ok, and then after Deasterway
+[00:02:57.000 -> 00:02:59.000] SPEAKER_01: the south of Deasterway comes
+[00:02:59.000 -> 00:03:01.000] SPEAKER_01: is that correct?
+[00:03:01.000 -> 00:03:03.000] SPEAKER_00: yes, there lives Herr Scholz
+[00:03:03.000 -> 00:03:05.000] SPEAKER_01: ok, then please get Herr Scholz
+[00:03:05.000 -> 00:03:07.000] SPEAKER_01: out of Deasterway from the fifth
+[00:03:07.000 -> 00:03:09.000] SPEAKER_01: wait a moment
+[00:03:09.000 -> 00:03:13.000] SPEAKER_01: Herr Scholz lives in the seventh
+[00:03:13.000 -> 00:03:15.000] SPEAKER_01: well, definitely
+[00:03:15.000 -> 00:03:17.000] SPEAKER_01: if you got Herr Scholz out of Deasterway
+[00:03:17.000 -> 00:03:19.000] SPEAKER_01: out of the fifth
+[00:03:19.000 -> 00:03:21.000] SPEAKER_01: then please go further east
+[00:03:21.000 -> 00:03:23.000] SPEAKER_01: and then you have to hit the uphill road
+[00:03:23.000 -> 00:03:25.000] SPEAKER_01: is that correct?
+[00:03:25.000 -> 00:03:27.000] SPEAKER_01: yes, there is the uphill road
+[00:03:27.000 -> 00:03:29.000] SPEAKER_01: then please go left in the north
+[00:03:29.000 -> 00:03:31.000] SPEAKER_01: then on the right side
+[00:03:31.000 -> 00:03:33.000] SPEAKER_01: the shopping pass
+[00:03:33.000 -> 00:03:35.000] SPEAKER_01: yes, there is the uphill road
+[00:03:35.000 -> 00:03:37.000] SPEAKER_01: yes, exactly
+[00:03:37.000 -> 00:03:39.000] SPEAKER_01: and then you have to
+[00:03:39.000 -> 00:03:41.000] SPEAKER_01: then on the right again
+[00:03:41.000 -> 00:03:43.000] SPEAKER_01: before I start
+[00:03:43.000 -> 00:03:45.000] SPEAKER_01: I have the puddle park, is that correct?
+[00:03:45.000 -> 00:03:47.000] SPEAKER_00: yes, it is under the entrance
+[00:03:47.000 -> 00:03:49.000] SPEAKER_01: yes, the puddle park
+[00:03:49.000 -> 00:03:51.000] SPEAKER_01: well, you get it all the way around
+[00:03:51.000 -> 00:03:53.000] SPEAKER_01: and then you get it in a street
+[00:03:53.000 -> 00:03:55.000] SPEAKER_01: I have a line
+[00:03:55.000 -> 00:03:57.000] SPEAKER_01: I'll read it first
+[00:03:57.000 -> 00:03:59.000] SPEAKER_01: yes, start with the stramberg
+[00:03:59.000 -> 00:04:01.000] SPEAKER_01: then the camp in the way
+[00:04:01.000 -> 00:04:03.000] UNKNOWN: with C
+[00:04:03.000 -> 00:04:05.000] SPEAKER_01: and then the breadcrumbs
+[00:04:05.000 -> 00:04:07.000] SPEAKER_01: everything is clear
+[00:04:07.000 -> 00:04:09.000] SPEAKER_01: yes, ok
+[00:04:09.000 -> 00:04:11.000] SPEAKER_00: first the camp in the way
+[00:04:11.000 -> 00:04:13.000] SPEAKER_00: then the stramberg
+[00:04:13.000 -> 00:04:15.000] SPEAKER_00: then the breadcrumbs
+[00:04:15.000 -> 00:04:17.000] SPEAKER_00: yes, I have seen my puddle park
+[00:04:17.000 -> 00:04:19.000] SPEAKER_01: no, no
+[00:04:19.000 -> 00:04:21.000] SPEAKER_01: that was already again
+[00:04:21.000 -> 00:04:23.000] SPEAKER_01: and then you have to
+[00:04:23.000 -> 00:04:25.000] SPEAKER_01: I have two streets
+[00:04:25.000 -> 00:04:27.000] SPEAKER_01: once the bag lane
+[00:04:27.000 -> 00:04:29.000] SPEAKER_01: and once the
+[00:04:35.000 -> 00:04:37.000] SPEAKER_01: is that correct?
+[00:04:37.000 -> 00:04:39.000] UNKNOWN: yes
+[00:04:41.000 -> 00:04:43.000] SPEAKER_00: that is correct
+[00:04:43.000 -> 00:04:45.000] UNKNOWN: that is always wrong
+[00:04:45.000 -> 00:04:47.000] SPEAKER_01: I think
+[00:05:13.000 -> 00:05:15.000] UNKNOWN: ok
+[00:05:43.000 -> 00:05:45.000] SPEAKER_00: yes
+[00:06:13.000 -> 00:06:15.000] SPEAKER_03: what is that?
+[00:06:15.000 -> 00:06:17.000] UNKNOWN: the newspaper
+[00:06:25.000 -> 00:06:27.000] SPEAKER_00: then you get one exactly
+[00:06:29.000 -> 00:06:31.000] SPEAKER_01: do they not know that it is scientific here?
+[00:06:31.000 -> 00:06:33.000] SPEAKER_01: yes, they have to believe it
+[00:06:33.000 -> 00:06:35.000] SPEAKER_03: yes, they are going over there
+[00:06:35.000 -> 00:06:37.000] SPEAKER_03: for the scientific
+[00:06:39.000 -> 00:06:41.000] SPEAKER_00: that was 45
+[00:06:43.000 -> 00:06:45.000] UNKNOWN: ok, continue
+[00:06:45.000 -> 00:06:47.000] UNKNOWN: I have two streets
+[00:06:47.000 -> 00:06:49.000] SPEAKER_01: which have to go from the breadcrumbs
+[00:06:49.000 -> 00:06:51.000] SPEAKER_01: the bag lane and the pink ring
+[00:06:51.000 -> 00:06:53.000] SPEAKER_01: is that correct?
+[00:06:53.000 -> 00:06:55.000] SPEAKER_00: yes, first the pink ring and then the bag lane
+[00:06:55.000 -> 00:06:57.000] SPEAKER_01: I already thought that there was something different
+[00:06:57.000 -> 00:06:59.000] SPEAKER_01: yes, that is also forbidden
+[00:06:59.000 -> 00:07:01.000] UNKNOWN: is that not good?
+[00:07:01.000 -> 00:07:03.000] SPEAKER_00: because we all have to do it in 10 seconds
+[00:07:13.000 -> 00:07:15.000] UNKNOWN: ok
+[00:07:29.000 -> 00:07:31.000] SPEAKER_00: with 50?
+[00:07:31.000 -> 00:07:33.000] SPEAKER_00: yes, with 130
+[00:07:33.000 -> 00:07:35.000] SPEAKER_00: yes
+[00:07:41.000 -> 00:07:43.000] SPEAKER_00: but about 10 kilometers
+[00:07:43.000 -> 00:07:45.000] UNKNOWN: it is very dark
+[00:07:45.000 -> 00:07:47.000] SPEAKER_00: I want to have a cup of coffee
+[00:07:47.000 -> 00:07:49.000] SPEAKER_00: that is a long way
+[00:07:49.000 -> 00:07:51.000] SPEAKER_00: we will close it now
+[00:07:51.000 -> 00:07:53.000] SPEAKER_00: for the science
+[00:07:53.000 -> 00:07:55.000] SPEAKER_02: you can not do that
+[00:07:55.000 -> 00:07:57.000] SPEAKER_02: for the science
+[00:07:57.000 -> 00:07:59.000] SPEAKER_01: we are scientists
+[00:07:59.000 -> 00:08:01.000] SPEAKER_01: let us through, we are scientists
+[00:08:01.000 -> 00:08:03.000] UNKNOWN: ok
+[00:08:03.000 -> 00:08:05.000] SPEAKER_01: we want to get a manfred dahnke
+[00:08:05.000 -> 00:08:07.000] SPEAKER_01: yes, a manfred dahnke
+[00:08:07.000 -> 00:08:09.000] SPEAKER_00: he is with me in the pink ring
+[00:08:09.000 -> 00:08:11.000] SPEAKER_00: on the first street
+[00:08:11.000 -> 00:08:13.000] SPEAKER_00: I have two houses here
+[00:08:13.000 -> 00:08:15.000] SPEAKER_00: once V and once T
+[00:08:15.000 -> 00:08:17.000] SPEAKER_00: but the manfred dahnke is far away
+[00:08:17.000 -> 00:08:19.000] SPEAKER_01: then please do not get it from the T
+[00:08:19.000 -> 00:08:21.000] SPEAKER_01: but from the W
+[00:08:21.000 -> 00:08:23.000] SPEAKER_01: yes, I will write it down
+[00:08:23.000 -> 00:08:25.000] SPEAKER_01: manfred dahnke
+[00:08:25.000 -> 00:08:27.000] SPEAKER_01: we are going to sing
+[00:08:27.000 -> 00:08:29.000] SPEAKER_01: I can't do it
+[00:08:29.000 -> 00:08:31.000] SPEAKER_01: yes, I can
+[00:08:31.000 -> 00:08:33.000] SPEAKER_01: that is good
+[00:08:33.000 -> 00:08:35.000] SPEAKER_01: ok, if you have collected manfred dahnke
+[00:08:35.000 -> 00:08:37.000] SPEAKER_01: go further west
+[00:08:37.000 -> 00:08:39.000] SPEAKER_01: and then please let the right
+[00:08:39.000 -> 00:08:41.000] SPEAKER_01: crossroads lie and drive through the pudel park
+[00:08:41.000 -> 00:08:43.000] UNKNOWN: crossroads
+[00:08:43.000 -> 00:08:45.000] SPEAKER_00: is that right?
+[00:08:45.000 -> 00:08:47.000] SPEAKER_01: oh, that is not possible
+[00:08:47.000 -> 00:08:49.000] SPEAKER_00: no, we already have that

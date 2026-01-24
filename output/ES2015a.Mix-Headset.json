@@ -1,0 +1,1556 @@
+[
+  {
+    "start": 30.0,
+    "end": 45.18,
+    "speaker": "UNKNOWN",
+    "text": "TC'd."
+  },
+  {
+    "start": 45.18,
+    "end": 47.18,
+    "speaker": "UNKNOWN",
+    "text": "Okay."
+  },
+  {
+    "start": 66.18,
+    "end": 68.18,
+    "speaker": "UNKNOWN",
+    "text": "Welcome to the meeting, everyone."
+  },
+  {
+    "start": 69.18,
+    "end": 71.18,
+    "speaker": "UNKNOWN",
+    "text": "I'm going to attempt to make this into a slide show."
+  },
+  {
+    "start": 75.18,
+    "end": 77.18,
+    "speaker": "UNKNOWN",
+    "text": "I'm going to do a first message."
+  },
+  {
+    "start": 77.18,
+    "end": 79.18,
+    "speaker": "UNKNOWN",
+    "text": "I did."
+  },
+  {
+    "start": 79.18,
+    "end": 81.18,
+    "speaker": "UNKNOWN",
+    "text": "Twice."
+  },
+  {
+    "start": 81.18,
+    "end": 83.18,
+    "speaker": "UNKNOWN",
+    "text": "I'll just take a moment."
+  },
+  {
+    "start": 83.18,
+    "end": 85.18,
+    "speaker": "SPEAKER_00",
+    "text": "Okay."
+  },
+  {
+    "start": 85.18,
+    "end": 87.18,
+    "speaker": "SPEAKER_01",
+    "text": "Okay."
+  },
+  {
+    "start": 87.18,
+    "end": 89.18,
+    "speaker": "UNKNOWN",
+    "text": "Okay."
+  },
+  {
+    "start": 89.18,
+    "end": 91.18,
+    "speaker": "UNKNOWN",
+    "text": "Okay."
+  },
+  {
+    "start": 91.18,
+    "end": 93.18,
+    "speaker": "UNKNOWN",
+    "text": "Okay."
+  },
+  {
+    "start": 93.18,
+    "end": 95.18,
+    "speaker": "SPEAKER_00",
+    "text": "Okay."
+  },
+  {
+    "start": 95.18,
+    "end": 97.18,
+    "speaker": "SPEAKER_00",
+    "text": "Okay."
+  },
+  {
+    "start": 97.18,
+    "end": 99.18,
+    "speaker": "UNKNOWN",
+    "text": "Okay."
+  },
+  {
+    "start": 99.18,
+    "end": 101.18,
+    "speaker": "UNKNOWN",
+    "text": "Okay."
+  },
+  {
+    "start": 101.18,
+    "end": 103.18,
+    "speaker": "SPEAKER_00",
+    "text": "Okay."
+  },
+  {
+    "start": 103.18,
+    "end": 107.18,
+    "speaker": "UNKNOWN",
+    "text": "Okay."
+  },
+  {
+    "start": 107.18,
+    "end": 109.18,
+    "speaker": "UNKNOWN",
+    "text": "Okay."
+  },
+  {
+    "start": 109.18,
+    "end": 123.18,
+    "speaker": "UNKNOWN",
+    "text": "Okay."
+  },
+  {
+    "start": 123.18,
+    "end": 125.18,
+    "speaker": "SPEAKER_00",
+    "text": "Okay."
+  },
+  {
+    "start": 125.18,
+    "end": 127.18,
+    "speaker": "SPEAKER_00",
+    "text": "We'll have to deal with this,"
+  },
+  {
+    "start": 127.18,
+    "end": 135.18,
+    "speaker": "SPEAKER_00",
+    "text": "This is the first meeting for developing a new product here."
+  },
+  {
+    "start": 135.18,
+    "end": 138.18,
+    "speaker": "SPEAKER_00",
+    "text": "I'm Heather, I'm your project manager."
+  },
+  {
+    "start": 138.18,
+    "end": 143.18,
+    "speaker": "SPEAKER_00",
+    "text": "Okay, so that was the opening."
+  },
+  {
+    "start": 143.18,
+    "end": 146.18,
+    "speaker": "SPEAKER_00",
+    "text": "The first thing we'll do is get acquainted with one another."
+  },
+  {
+    "start": 146.18,
+    "end": 152.18,
+    "speaker": "SPEAKER_00",
+    "text": "Everyone can go around and explain their role and their name."
+  },
+  {
+    "start": 152.18,
+    "end": 156.18,
+    "speaker": "SPEAKER_03",
+    "text": "Okay, my name is Poppy. I'm the industrial designer for this project."
+  },
+  {
+    "start": 156.18,
+    "end": 160.18,
+    "speaker": "SPEAKER_03",
+    "text": "I'm going to be responsible for the functional design phase,"
+  },
+  {
+    "start": 160.18,
+    "end": 165.18,
+    "speaker": "SPEAKER_03",
+    "text": "also the conceptual design and the detailed design for the final product."
+  },
+  {
+    "start": 165.18,
+    "end": 167.18,
+    "speaker": "UNKNOWN",
+    "text": "Nice to meet you Poppy."
+  },
+  {
+    "start": 167.18,
+    "end": 173.18,
+    "speaker": "SPEAKER_02",
+    "text": "My name is Tara, I'm the user interface designer."
+  },
+  {
+    "start": 173.18,
+    "end": 178.18,
+    "speaker": "SPEAKER_02",
+    "text": "I will also be responsible for the functional design phase, the conceptual design phase"
+  },
+  {
+    "start": 178.18,
+    "end": 185.18,
+    "speaker": "SPEAKER_02",
+    "text": "and the detailed design phase of the user interface design."
+  },
+  {
+    "start": 185.18,
+    "end": 188.18,
+    "speaker": "SPEAKER_01",
+    "text": "Hi, I'm Genevieve, I'm the marketing expert."
+  },
+  {
+    "start": 188.18,
+    "end": 190.18,
+    "speaker": "SPEAKER_01",
+    "text": "I'm an expert at marketing."
+  },
+  {
+    "start": 190.18,
+    "end": 194.18,
+    "speaker": "SPEAKER_01",
+    "text": "I'll be telling you guys about the user requirements specifications for a new product."
+  },
+  {
+    "start": 194.18,
+    "end": 202.18,
+    "speaker": "SPEAKER_01",
+    "text": "I'll be doing some trend watching in the conceptual design and product evaluation for the design phase."
+  },
+  {
+    "start": 202.18,
+    "end": 209.18,
+    "speaker": "SPEAKER_00",
+    "text": "Alright, I'm Heather and I'm the set on your project manager."
+  },
+  {
+    "start": 209.18,
+    "end": 212.18,
+    "speaker": "SPEAKER_00",
+    "text": "Well, you can pretty much read what it is that I'm doing."
+  },
+  {
+    "start": 212.18,
+    "end": 220.18,
+    "speaker": "UNKNOWN",
+    "text": "But, um, yeah."
+  },
+  {
+    "start": 220.18,
+    "end": 226.18,
+    "speaker": "SPEAKER_00",
+    "text": "And tool training is one thing that we're going to be doing today,"
+  },
+  {
+    "start": 226.18,
+    "end": 238.18,
+    "speaker": "SPEAKER_00",
+    "text": "as well as planning the project, how we're going to create this product and discuss our aims and objectives of this,"
+  },
+  {
+    "start": 238.18,
+    "end": 249.18,
+    "speaker": "SPEAKER_00",
+    "text": "which brings us to our next subject, is, um, as a team we're going to be designing and creating a new kind of remote control."
+  },
+  {
+    "start": 249.18,
+    "end": 256.18,
+    "speaker": "SPEAKER_00",
+    "text": "We want this to be a marketable product that can be trendy,"
+  },
+  {
+    "start": 256.18,
+    "end": 268.18,
+    "speaker": "SPEAKER_00",
+    "text": "a completely new style so that it can really appeal to a generation that doesn't want a simple, plain kind of channel changer."
+  },
+  {
+    "start": 268.18,
+    "end": 281.18,
+    "speaker": "SPEAKER_00",
+    "text": "And it needs to be user friendly for maybe, for an example, for people that can't see the numbers as well or perhaps an ergonomic design."
+  },
+  {
+    "start": 282.18,
+    "end": 285.18,
+    "speaker": "SPEAKER_03",
+    "text": "This is television remote control."
+  },
+  {
+    "start": 285.18,
+    "end": 293.18,
+    "speaker": "UNKNOWN",
+    "text": "Yes, it's a television remote control."
+  },
+  {
+    "start": 293.18,
+    "end": 296.18,
+    "speaker": "SPEAKER_00",
+    "text": "I believe I should be taking minutes on this right now."
+  },
+  {
+    "start": 296.18,
+    "end": 310.18,
+    "speaker": "SPEAKER_00",
+    "text": "So, alright."
+  },
+  {
+    "start": 310.18,
+    "end": 322.18,
+    "speaker": "SPEAKER_00",
+    "text": "The way that we're going to go about this is we'll have a time where we can come up with new ideas alone and work on the project."
+  },
+  {
+    "start": 322.18,
+    "end": 333.18,
+    "speaker": "SPEAKER_00",
+    "text": "And then after we've brainstormed and thought about we can come together in a meeting and discuss what kind of functional design we want to use,"
+  },
+  {
+    "start": 333.18,
+    "end": 336.18,
+    "speaker": "SPEAKER_00",
+    "text": "same with conceptual design and detailed design."
+  },
+  {
+    "start": 336.18,
+    "end": 351.18,
+    "speaker": "SPEAKER_00",
+    "text": "So, making sure that it's usable, that it's feasible to create and come up with a concept of what we want it to look like."
+  },
+  {
+    "start": 351.18,
+    "end": 354.18,
+    "speaker": "SPEAKER_00",
+    "text": "Tool training."
+  },
+  {
+    "start": 354.18,
+    "end": 356.18,
+    "speaker": "SPEAKER_00",
+    "text": "I'll save everyone."
+  },
+  {
+    "start": 356.18,
+    "end": 359.18,
+    "speaker": "SPEAKER_00",
+    "text": "Okay, great."
+  },
+  {
+    "start": 359.18,
+    "end": 371.18,
+    "speaker": "SPEAKER_00",
+    "text": "One thing that we're going to do is become more acquainted with the tools that we have access to for our project."
+  },
+  {
+    "start": 371.18,
+    "end": 373.18,
+    "speaker": "SPEAKER_00",
+    "text": "One of them is our whiteboard."
+  },
+  {
+    "start": 373.18,
+    "end": 387.18,
+    "speaker": "SPEAKER_00",
+    "text": "And as a sort of team building moment, I'd like us to try out the whiteboard by expressing our favorite animal and the characteristics of that animal."
+  },
+  {
+    "start": 388.18,
+    "end": 392.18,
+    "speaker": "SPEAKER_00",
+    "text": "Why that should be your favorite animal."
+  },
+  {
+    "start": 392.18,
+    "end": 396.18,
+    "speaker": "SPEAKER_00",
+    "text": "So, I'm assuming that we should do that now."
+  },
+  {
+    "start": 396.18,
+    "end": 397.18,
+    "speaker": "SPEAKER_03",
+    "text": "Okay."
+  },
+  {
+    "start": 397.18,
+    "end": 398.18,
+    "speaker": "UNKNOWN",
+    "text": "Okay."
+  },
+  {
+    "start": 398.18,
+    "end": 401.18,
+    "speaker": "SPEAKER_00",
+    "text": "With our microphone still attached to our bodies."
+  },
+  {
+    "start": 401.18,
+    "end": 402.18,
+    "speaker": "SPEAKER_00",
+    "text": "Okay."
+  },
+  {
+    "start": 402.18,
+    "end": 403.18,
+    "speaker": "UNKNOWN",
+    "text": "Okay."
+  },
+  {
+    "start": 403.18,
+    "end": 404.18,
+    "speaker": "UNKNOWN",
+    "text": "Okay."
+  },
+  {
+    "start": 404.18,
+    "end": 405.18,
+    "speaker": "UNKNOWN",
+    "text": "Okay."
+  },
+  {
+    "start": 405.18,
+    "end": 414.18,
+    "speaker": "UNKNOWN",
+    "text": "What's my favorite animal?"
+  },
+  {
+    "start": 414.18,
+    "end": 418.18,
+    "speaker": "UNKNOWN",
+    "text": "Do come up."
+  },
+  {
+    "start": 418.18,
+    "end": 423.18,
+    "speaker": "SPEAKER_00",
+    "text": "This is a team building time."
+  },
+  {
+    "start": 423.18,
+    "end": 426.18,
+    "speaker": "SPEAKER_00",
+    "text": "Okay, cool."
+  },
+  {
+    "start": 426.18,
+    "end": 432.18,
+    "speaker": "SPEAKER_00",
+    "text": "My favorite animal, which changes all the time."
+  },
+  {
+    "start": 432.18,
+    "end": 439.18,
+    "speaker": "UNKNOWN",
+    "text": "Right now it is an elk."
+  },
+  {
+    "start": 439.18,
+    "end": 440.18,
+    "speaker": "SPEAKER_00",
+    "text": "Okay."
+  },
+  {
+    "start": 440.18,
+    "end": 441.18,
+    "speaker": "SPEAKER_00",
+    "text": "Okay."
+  },
+  {
+    "start": 441.18,
+    "end": 442.18,
+    "speaker": "SPEAKER_00",
+    "text": "All right."
+  },
+  {
+    "start": 442.18,
+    "end": 443.18,
+    "speaker": "UNKNOWN",
+    "text": "So."
+  },
+  {
+    "start": 461.18,
+    "end": 467.18,
+    "speaker": "SPEAKER_00",
+    "text": "It has Holly growing out of its head."
+  },
+  {
+    "start": 467.18,
+    "end": 469.18,
+    "speaker": "SPEAKER_03",
+    "text": "Do you have elk?"
+  },
+  {
+    "start": 469.18,
+    "end": 470.18,
+    "speaker": "SPEAKER_00",
+    "text": "Yes."
+  },
+  {
+    "start": 470.18,
+    "end": 471.18,
+    "speaker": "SPEAKER_03",
+    "text": "You do."
+  },
+  {
+    "start": 471.18,
+    "end": 472.18,
+    "speaker": "SPEAKER_03",
+    "text": "You have moose too."
+  },
+  {
+    "start": 472.18,
+    "end": 474.18,
+    "speaker": "SPEAKER_03",
+    "text": "You have moose, I mean deer."
+  },
+  {
+    "start": 474.18,
+    "end": 477.18,
+    "speaker": "SPEAKER_00",
+    "text": "Do you have sheep?"
+  },
+  {
+    "start": 477.18,
+    "end": 479.18,
+    "speaker": "SPEAKER_03",
+    "text": "Yeah, cows."
+  },
+  {
+    "start": 479.18,
+    "end": 480.18,
+    "speaker": "SPEAKER_03",
+    "text": "Okay."
+  },
+  {
+    "start": 480.18,
+    "end": 485.18,
+    "speaker": "UNKNOWN",
+    "text": "I'm a really good artist."
+  },
+  {
+    "start": 485.18,
+    "end": 486.18,
+    "speaker": "SPEAKER_03",
+    "text": "Yeah."
+  },
+  {
+    "start": 486.18,
+    "end": 487.18,
+    "speaker": "SPEAKER_00",
+    "text": "Thanks."
+  },
+  {
+    "start": 487.18,
+    "end": 489.18,
+    "speaker": "SPEAKER_00",
+    "text": "This is my..."
+  },
+  {
+    "start": 489.18,
+    "end": 491.18,
+    "speaker": "SPEAKER_00",
+    "text": "Very shapely."
+  },
+  {
+    "start": 491.18,
+    "end": 492.18,
+    "speaker": "UNKNOWN",
+    "text": "Okay."
+  },
+  {
+    "start": 492.18,
+    "end": 497.18,
+    "speaker": "SPEAKER_01",
+    "text": "That's a sketching of my elk."
+  },
+  {
+    "start": 497.18,
+    "end": 503.18,
+    "speaker": "SPEAKER_00",
+    "text": "And it is my favorite animal right now because it is a large, beautiful, majestic creature"
+  },
+  {
+    "start": 503.18,
+    "end": 513.1800000000001,
+    "speaker": "SPEAKER_00",
+    "text": "that in a way it looks kind of awkward because it's on spinning legs and it can really overcome"
+  },
+  {
+    "start": 513.1800000000001,
+    "end": 515.1800000000001,
+    "speaker": "SPEAKER_00",
+    "text": "harsh terrain."
+  },
+  {
+    "start": 515.18,
+    "end": 522.18,
+    "speaker": "SPEAKER_00",
+    "text": "And although it's gorgeous, it's also very dangerous because it has strong antlers and"
+  },
+  {
+    "start": 522.18,
+    "end": 532.18,
+    "speaker": "SPEAKER_00",
+    "text": "it can really combat its enemies even like if it's an herbivore, but it can really defend"
+  },
+  {
+    "start": 532.18,
+    "end": 533.18,
+    "speaker": "SPEAKER_03",
+    "text": "itself."
+  },
+  {
+    "start": 533.18,
+    "end": 534.18,
+    "speaker": "SPEAKER_03",
+    "text": "All right."
+  },
+  {
+    "start": 534.18,
+    "end": 535.18,
+    "speaker": "SPEAKER_03",
+    "text": "All right."
+  },
+  {
+    "start": 535.18,
+    "end": 536.18,
+    "speaker": "SPEAKER_00",
+    "text": "Okay."
+  },
+  {
+    "start": 536.18,
+    "end": 537.18,
+    "speaker": "UNKNOWN",
+    "text": "Good."
+  },
+  {
+    "start": 537.18,
+    "end": 555.18,
+    "speaker": "UNKNOWN",
+    "text": "I'm going to take minutes while you guys express your favorite animals."
+  },
+  {
+    "start": 555.18,
+    "end": 559.18,
+    "speaker": "UNKNOWN",
+    "text": "I think animal ever."
+  },
+  {
+    "start": 559.18,
+    "end": 564.18,
+    "speaker": "SPEAKER_03",
+    "text": "I like all sorts of animals, but for the moment I'm going to draw a cat in memory of my cat"
+  },
+  {
+    "start": 564.18,
+    "end": 566.18,
+    "speaker": "SPEAKER_03",
+    "text": "that died recently."
+  },
+  {
+    "start": 566.18,
+    "end": 591.18,
+    "speaker": "UNKNOWN",
+    "text": "I'm going to take a little bit of a strange drawing that I made."
+  },
+  {
+    "start": 591.18,
+    "end": 597.18,
+    "speaker": "SPEAKER_03",
+    "text": "I'm not as artistic as Heather's drawing, a bit more cartoon-cred, but I like cats because"
+  },
+  {
+    "start": 597.18,
+    "end": 602.18,
+    "speaker": "SPEAKER_03",
+    "text": "they're so independent and they always seem to be doing what they want to be doing."
+  },
+  {
+    "start": 602.18,
+    "end": 607.18,
+    "speaker": "SPEAKER_03",
+    "text": "But that doesn't mean they're completely not sociable because they enjoy interacting with"
+  },
+  {
+    "start": 607.18,
+    "end": 614.18,
+    "speaker": "SPEAKER_03",
+    "text": "humans as well and they seem to enjoy the good things like sunshine and running around"
+  },
+  {
+    "start": 614.18,
+    "end": 618.18,
+    "speaker": "SPEAKER_03",
+    "text": "inside as well as being inside and enjoying their food."
+  },
+  {
+    "start": 618.18,
+    "end": 625.18,
+    "speaker": "SPEAKER_03",
+    "text": "Generally, they just seem so cool and they just know what they're doing."
+  },
+  {
+    "start": 625.18,
+    "end": 628.18,
+    "speaker": "SPEAKER_03",
+    "text": "I recognize they're got it sorted."
+  },
+  {
+    "start": 628.18,
+    "end": 630.18,
+    "speaker": "SPEAKER_03",
+    "text": "They know what they want."
+  },
+  {
+    "start": 630.18,
+    "end": 640.18,
+    "speaker": "UNKNOWN",
+    "text": "Basically that's why I like cats."
+  },
+  {
+    "start": 640.18,
+    "end": 641.18,
+    "speaker": "SPEAKER_02",
+    "text": "Okay."
+  },
+  {
+    "start": 641.18,
+    "end": 648.18,
+    "speaker": "SPEAKER_02",
+    "text": "I think my favorite animal would be a dog, but I'm not really sure how to draw one."
+  },
+  {
+    "start": 648.18,
+    "end": 657.18,
+    "speaker": "SPEAKER_02",
+    "text": "I've never drawn a dog, I'm tempted to draw a snail because I draw them."
+  },
+  {
+    "start": 657.18,
+    "end": 659.18,
+    "speaker": "SPEAKER_02",
+    "text": "Really easy to draw."
+  },
+  {
+    "start": 659.18,
+    "end": 661.18,
+    "speaker": "UNKNOWN",
+    "text": "I forget it."
+  },
+  {
+    "start": 661.18,
+    "end": 667.18,
+    "speaker": "SPEAKER_02",
+    "text": "Right, it's going to be a really funny dog because I'm not sure how to draw a dog."
+  },
+  {
+    "start": 667.18,
+    "end": 671.18,
+    "speaker": "SPEAKER_03",
+    "text": "Well, there are loads of different types of dogs that sure represent one kind of dog."
+  },
+  {
+    "start": 671.18,
+    "end": 674.18,
+    "speaker": "SPEAKER_02",
+    "text": "It's a cartoon dog, I think."
+  },
+  {
+    "start": 674.18,
+    "end": 677.18,
+    "speaker": "SPEAKER_02",
+    "text": "I don't think..."
+  },
+  {
+    "start": 677.18,
+    "end": 685.18,
+    "speaker": "UNKNOWN",
+    "text": "It's a scary cartoon dog."
+  },
+  {
+    "start": 685.18,
+    "end": 688.18,
+    "speaker": "SPEAKER_02",
+    "text": "That is not a good dog."
+  },
+  {
+    "start": 688.18,
+    "end": 691.18,
+    "speaker": "SPEAKER_02",
+    "text": "It looks kind of like a person."
+  },
+  {
+    "start": 691.18,
+    "end": 694.18,
+    "speaker": "SPEAKER_02",
+    "text": "It's a Pinocchio."
+  },
+  {
+    "start": 694.18,
+    "end": 697.18,
+    "speaker": "SPEAKER_02",
+    "text": "I don't know how to draw a dog."
+  },
+  {
+    "start": 697.18,
+    "end": 699.18,
+    "speaker": "SPEAKER_02",
+    "text": "I suppose it has a lot."
+  },
+  {
+    "start": 699.18,
+    "end": 701.18,
+    "speaker": "SPEAKER_02",
+    "text": "Oh my god."
+  },
+  {
+    "start": 701.18,
+    "end": 704.18,
+    "speaker": "SPEAKER_02",
+    "text": "You know what it's supposed to be."
+  },
+  {
+    "start": 704.18,
+    "end": 707.18,
+    "speaker": "SPEAKER_02",
+    "text": "It's a dog."
+  },
+  {
+    "start": 707.18,
+    "end": 713.18,
+    "speaker": "SPEAKER_02",
+    "text": "I like dogs because they're so good to humans."
+  },
+  {
+    "start": 713.18,
+    "end": 718.18,
+    "speaker": "SPEAKER_02",
+    "text": "They can be trained to be police dogs and see an eye dog."
+  },
+  {
+    "start": 718.18,
+    "end": 721.18,
+    "speaker": "SPEAKER_02",
+    "text": "They're just such friendly animals."
+  },
+  {
+    "start": 721.18,
+    "end": 724.18,
+    "speaker": "SPEAKER_02",
+    "text": "They're more of a companion than cats."
+  },
+  {
+    "start": 724.18,
+    "end": 729.18,
+    "speaker": "SPEAKER_02",
+    "text": "Yes, cats don't really like me, so I like them."
+  },
+  {
+    "start": 729.18,
+    "end": 735.18,
+    "speaker": "SPEAKER_02",
+    "text": "But they're just a family and warm and nice animals."
+  },
+  {
+    "start": 735.18,
+    "end": 738.18,
+    "speaker": "SPEAKER_02",
+    "text": "But don't look like that."
+  },
+  {
+    "start": 745.18,
+    "end": 748.18,
+    "speaker": "UNKNOWN",
+    "text": "Alrighty."
+  },
+  {
+    "start": 748.18,
+    "end": 751.18,
+    "speaker": "SPEAKER_01",
+    "text": "I feel like a robot."
+  },
+  {
+    "start": 751.18,
+    "end": 754.18,
+    "speaker": "SPEAKER_01",
+    "text": "I guess I had the most time to think about it."
+  },
+  {
+    "start": 754.18,
+    "end": 756.18,
+    "speaker": "SPEAKER_01",
+    "text": "I'm going to draw a butterfly."
+  },
+  {
+    "start": 756.18,
+    "end": 760.18,
+    "speaker": "SPEAKER_01",
+    "text": "I saw a butterfly yesterday that seemed to be the symbol of spring arriving."
+  },
+  {
+    "start": 760.18,
+    "end": 763.18,
+    "speaker": "SPEAKER_01",
+    "text": "It was actually the prettiest butterfly I've ever seen out in the wild."
+  },
+  {
+    "start": 763.18,
+    "end": 766.18,
+    "speaker": "SPEAKER_01",
+    "text": "I thought that was pretty cool in Scotland."
+  },
+  {
+    "start": 766.18,
+    "end": 770.18,
+    "speaker": "UNKNOWN",
+    "text": "It was a little pointier than that."
+  },
+  {
+    "start": 770.18,
+    "end": 773.18,
+    "speaker": "SPEAKER_01",
+    "text": "At first I thought it was a dead leaf."
+  },
+  {
+    "start": 773.18,
+    "end": 775.18,
+    "speaker": "SPEAKER_01",
+    "text": "Then it landed on the wall next to me."
+  },
+  {
+    "start": 775.18,
+    "end": 780.18,
+    "speaker": "SPEAKER_01",
+    "text": "But this part was all brown and had these big blue dots."
+  },
+  {
+    "start": 780.18,
+    "end": 785.18,
+    "speaker": "SPEAKER_01",
+    "text": "There was a green ring and there was red going out like this."
+  },
+  {
+    "start": 785.18,
+    "end": 787.18,
+    "speaker": "SPEAKER_00",
+    "text": "It's kind of like a peacock."
+  },
+  {
+    "start": 787.18,
+    "end": 789.18,
+    "speaker": "SPEAKER_01",
+    "text": "Yes, it was actually."
+  },
+  {
+    "start": 789.18,
+    "end": 791.18,
+    "speaker": "SPEAKER_01",
+    "text": "This part of the body was really dull."
+  },
+  {
+    "start": 791.18,
+    "end": 794.18,
+    "speaker": "SPEAKER_01",
+    "text": "Then it was the most colorful, exotic butterfly ever."
+  },
+  {
+    "start": 794.18,
+    "end": 796.18,
+    "speaker": "SPEAKER_01",
+    "text": "Wow, this is middle of Scotland in March."
+  },
+  {
+    "start": 796.18,
+    "end": 798.18,
+    "speaker": "SPEAKER_01",
+    "text": "I thought that was pretty cool."
+  },
+  {
+    "start": 798.18,
+    "end": 801.18,
+    "speaker": "SPEAKER_01",
+    "text": "It landed by a wall and let me look at it for about two minutes."
+  },
+  {
+    "start": 801.18,
+    "end": 804.18,
+    "speaker": "SPEAKER_01",
+    "text": "This would be my favorite animal because after all the snow,"
+  },
+  {
+    "start": 804.18,
+    "end": 807.18,
+    "speaker": "SPEAKER_01",
+    "text": "it seemed to say that spring is finally here."
+  },
+  {
+    "start": 807.18,
+    "end": 809.18,
+    "speaker": "SPEAKER_01",
+    "text": "Yeah, that one."
+  },
+  {
+    "start": 809.18,
+    "end": 811.18,
+    "speaker": "SPEAKER_01",
+    "text": "Great."
+  },
+  {
+    "start": 811.18,
+    "end": 813.18,
+    "speaker": "UNKNOWN",
+    "text": "What do we..."
+  },
+  {
+    "start": 817.18,
+    "end": 819.18,
+    "speaker": "SPEAKER_00",
+    "text": "Do you hear the eraser buzzing while you do that?"
+  },
+  {
+    "start": 819.18,
+    "end": 821.18,
+    "speaker": "SPEAKER_00",
+    "text": "Yes, I do."
+  },
+  {
+    "start": 821.18,
+    "end": 823.18,
+    "speaker": "UNKNOWN",
+    "text": "Right."
+  },
+  {
+    "start": 826.18,
+    "end": 830.18,
+    "speaker": "SPEAKER_00",
+    "text": "So now that we know how to use the whiteboard,"
+  },
+  {
+    "start": 830.18,
+    "end": 838.18,
+    "speaker": "SPEAKER_00",
+    "text": "the next thing we need to address is our financial department"
+  },
+  {
+    "start": 838.18,
+    "end": 840.18,
+    "speaker": "SPEAKER_00",
+    "text": "to meet our budget."
+  },
+  {
+    "start": 840.18,
+    "end": 842.18,
+    "speaker": "SPEAKER_00",
+    "text": "Or not meet our budget,"
+  },
+  {
+    "start": 842.18,
+    "end": 847.18,
+    "speaker": "SPEAKER_00",
+    "text": "but more like what kind of selling range we'll be looking at."
+  },
+  {
+    "start": 848.18,
+    "end": 854.18,
+    "speaker": "SPEAKER_00",
+    "text": "I want to make this as a selling price of 25 euros."
+  },
+  {
+    "start": 854.18,
+    "end": 860.18,
+    "speaker": "SPEAKER_00",
+    "text": "So we have to come up with a way to create a remote control"
+  },
+  {
+    "start": 860.18,
+    "end": 864.18,
+    "speaker": "SPEAKER_00",
+    "text": "where we can..."
+  },
+  {
+    "start": 864.18,
+    "end": 868.18,
+    "speaker": "SPEAKER_00",
+    "text": "Like the price to create it will be significantly less."
+  },
+  {
+    "start": 868.18,
+    "end": 873.18,
+    "speaker": "SPEAKER_00",
+    "text": "We'd like to make 50 million euro."
+  },
+  {
+    "start": 873.18,
+    "end": 876.18,
+    "speaker": "SPEAKER_00",
+    "text": "I'm assuming that's what the end means."
+  },
+  {
+    "start": 876.18,
+    "end": 880.18,
+    "speaker": "SPEAKER_00",
+    "text": "And make it for an international market."
+  },
+  {
+    "start": 880.18,
+    "end": 884.18,
+    "speaker": "SPEAKER_00",
+    "text": "One thing we'd have to think about internationally is in the design"
+  },
+  {
+    "start": 884.18,
+    "end": 888.18,
+    "speaker": "SPEAKER_00",
+    "text": "of different kinds of VCRs, things like that,"
+  },
+  {
+    "start": 888.18,
+    "end": 890.18,
+    "speaker": "SPEAKER_00",
+    "text": "depending on which country you are."
+  },
+  {
+    "start": 890.18,
+    "end": 893.18,
+    "speaker": "SPEAKER_00",
+    "text": "Another thing for the design team to think about."
+  },
+  {
+    "start": 893.18,
+    "end": 900.18,
+    "speaker": "SPEAKER_00",
+    "text": "We want it to cost an absolute maximum of 12 euro and 50 cents."
+  },
+  {
+    "start": 900.18,
+    "end": 906.18,
+    "speaker": "UNKNOWN",
+    "text": "Okay, so we'll have 100% profit then?"
+  },
+  {
+    "start": 906.18,
+    "end": 909.18,
+    "speaker": "UNKNOWN",
+    "text": "12.50."
+  },
+  {
+    "start": 909.18,
+    "end": 911.18,
+    "speaker": "UNKNOWN",
+    "text": "I'm bad at math."
+  },
+  {
+    "start": 911.18,
+    "end": 912.18,
+    "speaker": "SPEAKER_00",
+    "text": "Okay."
+  },
+  {
+    "start": 912.18,
+    "end": 913.18,
+    "speaker": "SPEAKER_00",
+    "text": "Okay."
+  },
+  {
+    "start": 913.18,
+    "end": 918.18,
+    "speaker": "SPEAKER_00",
+    "text": "So now that that is underway,"
+  },
+  {
+    "start": 918.18,
+    "end": 923.18,
+    "speaker": "UNKNOWN",
+    "text": "it is discussion time."
+  },
+  {
+    "start": 923.18,
+    "end": 925.18,
+    "speaker": "SPEAKER_00",
+    "text": "So this is time for us to bring our initial ideas"
+  },
+  {
+    "start": 925.18,
+    "end": 930.18,
+    "speaker": "UNKNOWN",
+    "text": "and suggestions that you may have so far."
+  },
+  {
+    "start": 930.18,
+    "end": 934.18,
+    "speaker": "SPEAKER_00",
+    "text": "Your personal experiences with remote controls"
+  },
+  {
+    "start": 934.18,
+    "end": 941.18,
+    "speaker": "SPEAKER_00",
+    "text": "and areas you see that could be improved in your experience with them."
+  },
+  {
+    "start": 941.18,
+    "end": 944.18,
+    "speaker": "SPEAKER_00",
+    "text": "Does anyone have any initial thoughts?"
+  },
+  {
+    "start": 944.18,
+    "end": 949.18,
+    "speaker": "SPEAKER_01",
+    "text": "I find it in the dark it's often hard to know what button you're pushing."
+  },
+  {
+    "start": 949.18,
+    "end": 954.18,
+    "speaker": "SPEAKER_00",
+    "text": "So it's something we could do to remedy that."
+  },
+  {
+    "start": 954.18,
+    "end": 955.18,
+    "speaker": "SPEAKER_03",
+    "text": "Okay."
+  },
+  {
+    "start": 955.18,
+    "end": 961.18,
+    "speaker": "SPEAKER_03",
+    "text": "I just find that in our house, the remote control always goes into things."
+  },
+  {
+    "start": 961.18,
+    "end": 963.18,
+    "speaker": "SPEAKER_03",
+    "text": "It's always worried through remote control."
+  },
+  {
+    "start": 963.18,
+    "end": 969.18,
+    "speaker": "SPEAKER_03",
+    "text": "So maybe if you could have some kind of tracking device with the remote control"
+  },
+  {
+    "start": 969.18,
+    "end": 972.18,
+    "speaker": "SPEAKER_03",
+    "text": "or some signal that you could find out where it was,"
+  },
+  {
+    "start": 972.18,
+    "end": 976.18,
+    "speaker": "SPEAKER_03",
+    "text": "I don't know, some kind of alarm, you can press a button on your wall."
+  },
+  {
+    "start": 976.18,
+    "end": 978.18,
+    "speaker": "SPEAKER_03",
+    "text": "Yeah, that's a great idea."
+  },
+  {
+    "start": 978.18,
+    "end": 981.18,
+    "speaker": "UNKNOWN",
+    "text": "It always gets lost."
+  },
+  {
+    "start": 981.18,
+    "end": 988.18,
+    "speaker": "SPEAKER_02",
+    "text": "Do you sometimes find that there's a lot of buttons on your remote control"
+  },
+  {
+    "start": 988.18,
+    "end": 989.18,
+    "speaker": "SPEAKER_02",
+    "text": "and you don't know what?"
+  },
+  {
+    "start": 989.18,
+    "end": 992.18,
+    "speaker": "SPEAKER_03",
+    "text": "Yeah, that you don't use hostage."
+  },
+  {
+    "start": 997.18,
+    "end": 999.18,
+    "speaker": "SPEAKER_01",
+    "text": "Some remote controls where there's kind of a hidden panel."
+  },
+  {
+    "start": 999.18,
+    "end": 1002.18,
+    "speaker": "SPEAKER_01",
+    "text": "So all those buttons that you don't really use unless you're programming or something,"
+  },
+  {
+    "start": 1002.18,
+    "end": 1003.18,
+    "speaker": "SPEAKER_01",
+    "text": "that's useful."
+  },
+  {
+    "start": 1003.18,
+    "end": 1004.18,
+    "speaker": "SPEAKER_01",
+    "text": "Yeah, it is."
+  },
+  {
+    "start": 1004.18,
+    "end": 1008.18,
+    "speaker": "SPEAKER_01",
+    "text": "So you just have the number buttons, power button, TV video button."
+  },
+  {
+    "start": 1008.18,
+    "end": 1010.18,
+    "speaker": "UNKNOWN",
+    "text": "Yeah."
+  },
+  {
+    "start": 1010.18,
+    "end": 1017.18,
+    "speaker": "SPEAKER_00",
+    "text": "Anything about the look of the remote control that you might have ideas about,"
+  },
+  {
+    "start": 1017.18,
+    "end": 1022.18,
+    "speaker": "SPEAKER_00",
+    "text": "maybe it could be instead of like a standard rectangular shape,"
+  },
+  {
+    "start": 1022.18,
+    "end": 1024.1799999999998,
+    "speaker": "SPEAKER_00",
+    "text": "it could be something more interesting."
+  },
+  {
+    "start": 1024.1799999999998,
+    "end": 1028.1799999999998,
+    "speaker": "UNKNOWN",
+    "text": "Like any ideas will do that you have at this point."
+  },
+  {
+    "start": 1028.1799999999998,
+    "end": 1030.1799999999998,
+    "speaker": "SPEAKER_01",
+    "text": "It could be shaped like a cauch."
+  },
+  {
+    "start": 1030.1799999999998,
+    "end": 1034.1799999999998,
+    "speaker": "SPEAKER_03",
+    "text": "Like a shell-shaped row."
+  },
+  {
+    "start": 1034.1799999999998,
+    "end": 1035.1799999999998,
+    "speaker": "SPEAKER_03",
+    "text": "Can hold it."
+  },
+  {
+    "start": 1035.1799999999998,
+    "end": 1037.1799999999998,
+    "speaker": "SPEAKER_03",
+    "text": "Are we going into kind of novelty factors here?"
+  },
+  {
+    "start": 1037.1799999999998,
+    "end": 1039.1799999999998,
+    "speaker": "SPEAKER_03",
+    "text": "Like I've seen in the first like a..."
+  },
+  {
+    "start": 1039.18,
+    "end": 1042.18,
+    "speaker": "SPEAKER_00",
+    "text": "Like a friendly, original aspect we're going for."
+  },
+  {
+    "start": 1042.18,
+    "end": 1043.18,
+    "speaker": "SPEAKER_00",
+    "text": "I mean, you're the designer too."
+  },
+  {
+    "start": 1043.18,
+    "end": 1047.18,
+    "speaker": "SPEAKER_00",
+    "text": "You can decide what kind of direction you want to go in."
+  },
+  {
+    "start": 1047.18,
+    "end": 1052.18,
+    "speaker": "SPEAKER_00",
+    "text": "But at this point in the first meeting, it can be any ideas that we just throw out there."
+  },
+  {
+    "start": 1052.18,
+    "end": 1057.18,
+    "speaker": "SPEAKER_03",
+    "text": "So if we're heading to have a huge profit out of this,"
+  },
+  {
+    "start": 1057.18,
+    "end": 1060.18,
+    "speaker": "SPEAKER_03",
+    "text": "it needs to be quite a university accepted thing."
+  },
+  {
+    "start": 1060.18,
+    "end": 1068.18,
+    "speaker": "SPEAKER_03",
+    "text": "Like a novelty thing might only sell a few things rather than like a general kind of more acceptable."
+  },
+  {
+    "start": 1068.18,
+    "end": 1072.18,
+    "speaker": "SPEAKER_03",
+    "text": "But we don't want to go to a boring thing because that one's not right."
+  },
+  {
+    "start": 1072.18,
+    "end": 1075.18,
+    "speaker": "SPEAKER_00",
+    "text": "And the key issue here is being trendy and original."
+  },
+  {
+    "start": 1075.18,
+    "end": 1079.18,
+    "speaker": "SPEAKER_00",
+    "text": "That does not necessarily mean it needs to be outrageous."
+  },
+  {
+    "start": 1079.18,
+    "end": 1081.18,
+    "speaker": "UNKNOWN",
+    "text": "Yeah."
+  },
+  {
+    "start": 1081.18,
+    "end": 1083.18,
+    "speaker": "SPEAKER_00",
+    "text": "We have five minutes left."
+  },
+  {
+    "start": 1083.18,
+    "end": 1089.18,
+    "speaker": "UNKNOWN",
+    "text": "So just to cover, we have one more thing."
+  },
+  {
+    "start": 1089.18,
+    "end": 1093.18,
+    "speaker": "SPEAKER_00",
+    "text": "Like you can go over your ideas, of course, in your own personal times."
+  },
+  {
+    "start": 1093.18,
+    "end": 1095.18,
+    "speaker": "SPEAKER_00",
+    "text": "Our next meeting will be in half an hour."
+  },
+  {
+    "start": 1095.18,
+    "end": 1104.18,
+    "speaker": "SPEAKER_00",
+    "text": "So you have half an hour to think about what you want to present or not present but bring to the meeting."
+  },
+  {
+    "start": 1104.18,
+    "end": 1106.18,
+    "speaker": "SPEAKER_00",
+    "text": "ID, whatever that stands for."
+  },
+  {
+    "start": 1106.18,
+    "end": 1107.18,
+    "speaker": "SPEAKER_00",
+    "text": "Industrial designer."
+  },
+  {
+    "start": 1107.18,
+    "end": 1108.18,
+    "speaker": "SPEAKER_00",
+    "text": "Industrial designer."
+  },
+  {
+    "start": 1108.18,
+    "end": 1111.18,
+    "speaker": "SPEAKER_00",
+    "text": "You have to remember these things."
+  },
+  {
+    "start": 1111.18,
+    "end": 1114.18,
+    "speaker": "SPEAKER_00",
+    "text": "You'll be beginning your working design."
+  },
+  {
+    "start": 1114.18,
+    "end": 1120.18,
+    "speaker": "SPEAKER_00",
+    "text": "UID, the technical functions design will be worked on the next 30 minutes."
+  },
+  {
+    "start": 1120.18,
+    "end": 1123.18,
+    "speaker": "SPEAKER_00",
+    "text": "Let me be how this can be achieved."
+  },
+  {
+    "start": 1123.18,
+    "end": 1131.18,
+    "speaker": "SPEAKER_00",
+    "text": "And we need the user requirements from the marketing expert."
+  },
+  {
+    "start": 1131.18,
+    "end": 1136.18,
+    "speaker": "SPEAKER_00",
+    "text": "You will get specific instructions of what to do in the next half an hour."
+  },
+  {
+    "start": 1136.18,
+    "end": 1138.18,
+    "speaker": "SPEAKER_00",
+    "text": "And I'll see you in half an hour."
+  },
+  {
+    "start": 1138.18,
+    "end": 1139.18,
+    "speaker": "SPEAKER_00",
+    "text": "Okay?"
+  },
+  {
+    "start": 1139.18,
+    "end": 1140.18,
+    "speaker": "SPEAKER_03",
+    "text": "Okay."
+  },
+  {
+    "start": 1140.18,
+    "end": 1141.18,
+    "speaker": "UNKNOWN",
+    "text": "Thank you."
+  }
+]
